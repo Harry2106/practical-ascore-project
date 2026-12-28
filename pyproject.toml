@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ascore"
+version = "0.1.0"
+description = "Application credit scoring on the Home Credit dataset"
+requires-python = ">=3.10"
+dependencies = [
+    "pandas>=2.2",
+    "numpy>=1.26",
+    "scikit-learn>=1.6",
+    "lightgbm>=4.7",
+    "optbinning>=0.21,<1.0",   # 1.x needs numpy 2
+    "matplotlib",
+    "shap>=0.49",
+    "pyarrow",
+    "pyyaml",
+    "joblib",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "ipykernel"]
+deploy = ["mlflow>=3.0", "fastapi", "uvicorn", "httpx"]   # notebook 07 onwards
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

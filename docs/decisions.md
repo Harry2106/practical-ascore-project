@@ -1,0 +1,22 @@
+# Decision log
+
+One short entry for each choice someone could question later.
+
+| Date | Decision | Why | What else was considered |
+|---|---|---|---|
+| 2026-12-27 | Group features into 5 pillars with a prefix: DEMO, PRODPARAM, EXT, BUREAU, BEHAV | Easy to trace each source and to build one sub-model per pillar | No prefix, with a separate lookup table only |
+| 2026-12-27 | `TOTAL_DEBT_INCOME` and `NEW_LOAN_SHARE` belong to BUREAU; building details and income to DEMO; loan-to-income ratios to PRODPARAM | Each feature needs exactly one pillar, even when it mixes sources | A separate pillar for mixed features |
+| 2026-12-27 | Drop 17 bureau rows updated after application day | They may contain future information | Keep them |
+| 2026-12-27 | Card utilization = debt / `AMT_CREDIT_SUM` | `AMT_CREDIT_SUM_LIMIT` is the unused limit, not the total; AUC 0.631 vs 0.615 | Debt / `AMT_CREDIT_SUM_LIMIT` |
+| 2026-12-27 | Fit the combined external score on train only, with 5-fold scores for train | It learns from the target, so it could leak | Fit on all customers; simple mean of the scores |
+| 2026-12-27 | Drop 18 quasi-constant features, where one value covers more than 99% of train customers (`max_top_share: 0.99`): 16 `FLAG_DOCUMENT_*`, `FLAG_MOBIL`, `FLAG_CONT_MOBILE` | The rare group is 1% of customers or less, so each adds little; 189 features become 171 | Keep `FLAG_DOCUMENT_13`, `14` and `16`, whose rare groups have a lower bad rate (3.0% to 5.2% vs 8.07%) |
+| 2026-12-27 | Two features are near-duplicates when the correlation of their WOE values on train is above 0.60 (`max_corr: 0.60`); keep the one with the higher IV | WOE lets us compare text and missing values too; 171 features become 68. On valid, Logistic Gini with all features as WOE is 0.522 vs 0.529 at a limit of 0.90, with 14 wrong-sign coefficients instead of 32 | A limit of 0.90 (120 features); correlation of the raw numbers, which cannot include text features |
+| 2026-12-27 | Logistic Regression uses the 68 features without near-duplicates; LightGBM uses all 171 | Near-duplicates make Logistic coefficients unstable, but rarely hurt LightGBM | One shared list for both models |
+| 2026-12-27 | Logistic Regression also needs an IV of at least 0.02 (`min_iv: 0.02`), for both `logreg` and `logreg_woe`; LightGBM keeps all 171 | 68 features become 36 and wrong-sign coefficients fall from 16 to 2. Gini on valid falls slightly: `logreg_woe` 0.522 to 0.517, `logreg` 0.509 to 0.505 | Keep all 68 features |
+| 2026-12-27 | In `logreg_woe`, remove features with a positive coefficient one at a time, refitting on train: `DEMO_AGE`, `DEMO_ADDRESS_MISMATCH`, `EXT_SOURCE_1` | WOE above 0 means safer, so a positive coefficient rewards the riskier group. 36 features become 33, and Gini on valid stays at about 0.516 | Keep them, since ranking is almost the same |
+| 2026-12-28 | In `pillar_pd_woe`, bin the 5 pillar PDs with OptBinning (up to 50 pre-bins, at least 2% of customers per bin, bad rate must rise) | About 20 bins per pillar. Gini on valid is 0.541, vs 0.535 with 10 equal-sized bins | 10, 20 or 50 equal-sized bins; no binning (`pillar_raw`, 0.544) |
+| 2026-12-28 | Final model `lgbm_v1` (tuned LightGBM on 171 raw features), chosen on valid before opening test. `pillar_v1` is the challenger and `lr_v1` the baseline | The goal is ranking: Gini on valid is 0.561 vs 0.543 and 0.516. Tuning cut the train-valid gap from 0.169 to 0.088 | `pillar_v1` as final: easier to explain, but about 2 Gini points lower |
+| 2026-12-28 | Use the raw PD of `lgbm_v1`, without a calibrator. Rule: add one only if observed / expected on valid is outside 0.95 to 1.05, or if it cuts the Brier score by at least 0.5% | Observed / expected is 0.993 on valid and 1.003 on test, and neither calibrator improves Brier on valid (5 folds) | Platt; isotonic, which also lowers Gini on valid from 0.561 to 0.558 |
+| 2026-12-28 | **Final model changed to `pillar_v1`**; `lgbm_v1` becomes the challenger. This replaces the earlier choice and was made after seeing test. The raw PD is kept, by the same rule | Easier to explain (5 sub-scores), to monitor by data source, and to keep running if one source fails. Cost on test: Gini 0.555 vs 0.567, and 58 fewer bads avoided when rejecting 10%. Observed / expected is 0.992 on valid and 1.001 on test | Keep `lgbm_v1`: better ranking, and a more accurate PD level for young customers, state servants and revolving loans |
+
+Worth recording: bad definition, dropped rows, variable limits, model choice, calibration, cut-off, assumptions.

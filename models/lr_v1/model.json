@@ -1,0 +1,52 @@
+{
+  "name": "lr_v1",
+  "saved_at": "2026-12-27T18:16:39+00:00",
+  "note": "logreg_woe. Baseline: LogReg on WOE from configs/features.json",
+  "metrics": {
+    "gini_train": 0.5246456549750218,
+    "gini_valid": 0.5163629603414004
+  },
+  "n_features": 33,
+  "features": [
+    "EXT_COMBINE_EXT_SCORE",
+    "PRODPARAM_CREDIT_TERM",
+    "BUREAU_DEBT_RATIO",
+    "DEMO_YEARS_EMPLOYED",
+    "BUREAU_BOTH_UTIL",
+    "BUREAU_COUNT_1Y",
+    "PRODPARAM_AMT_GOODS_PRICE",
+    "BUREAU_ACTIVE_SHARE",
+    "BUREAU_CARD_UTIL",
+    "BEHAV_INST_MAX_DPD_L2Y",
+    "DEMO_OCCUPATION_TYPE",
+    "PRODPARAM_CREDIT_GOODS",
+    "BEHAV_INST_LATE_SHARE",
+    "BEHAV_INST_MAX_DPD_L6M",
+    "DEMO_ORGANIZATION_TYPE",
+    "DEMO_REGION_RATING_CLIENT_W_CITY",
+    "DEMO_EDUCATION_LEVEL",
+    "DEMO_YEARS_SINCE_PHONE_CHANGE",
+    "BUREAU_CARD_ACTIVE",
+    "DEMO_CODE_GENDER",
+    "DEMO_FLOORSMAX_MEDI",
+    "BEHAV_INST_LATE_TREND",
+    "DEMO_YEARS_SINCE_ID_CHANGE",
+    "PRODPARAM_EXTRA_CREDIT",
+    "BEHAV_INST_DAYS_EARLY_MEAN",
+    "BUREAU_BOTH_DEBT",
+    "PRODPARAM_FLAG_DOCUMENT_3",
+    "DEMO_YEARS_SINCE_REGISTRATION",
+    "PRODPARAM_AMT_ANNUITY",
+    "DEMO_NAME_FAMILY_STATUS",
+    "DEMO_OWN_CAR_AGE",
+    "DEMO_REG_CITY_NOT_LIVE_CITY",
+    "BUREAU_TOTAL_DEBT_INCOME"
+  ],
+  "cat_features": [],
+  "libraries": {
+    "scikit-learn": "1.9.1",
+    "lightgbm": "4.7.0",
+    "pandas": "2.2.2",
+    "numpy": "1.26.4"
+  }
+}

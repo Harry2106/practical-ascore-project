@@ -1,0 +1,29 @@
+{
+  "model": "final_v1",
+  "same_as": "pillar_v1",
+  "results": {
+    "valid": {
+      "customers": 61502,
+      "bad_rate": 0.08072908198107379,
+      "gini": 0.5428264971912538,
+      "ks": 0.4094705779660268,
+      "observed_expected": 0.9918843341767462,
+      "brier": 0.06713470272956504
+    },
+    "test": {
+      "customers": 61503,
+      "bad_rate": 0.08072776937710356,
+      "gini": 0.5545255466677723,
+      "ks": 0.41743992944776653,
+      "observed_expected": 1.0008339790666658,
+      "brier": 0.06667514597138993
+    }
+  },
+  "reject_riskiest_10_percent_test": {
+    "bads_avoided": 1793.0,
+    "share_of_bads_avoided": 0.36112789526686806,
+    "share_of_goods_lost": 0.07708090134069122,
+    "bad_rate_before": 0.08072776937710356,
+    "bad_rate_after": 0.05730596907067495
+  }
+}

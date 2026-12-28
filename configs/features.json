@@ -1,0 +1,4393 @@
+{
+  "fitted_on": "train",
+  "limits": {
+    "max_missing": 0.95,
+    "max_top_share": 0.99,
+    "max_corr": 0.6,
+    "min_iv": 0.02,
+    "max_psi": 0.25
+  },
+  "experiments": {
+    "logreg": {
+      "model": "LogReg",
+      "raw": [
+        "EXT_COMBINE_EXT_SCORE",
+        "EXT_SOURCE_1",
+        "PRODPARAM_CREDIT_TERM",
+        "BUREAU_DEBT_RATIO",
+        "DEMO_YEARS_EMPLOYED",
+        "BUREAU_BOTH_UTIL",
+        "BUREAU_COUNT_1Y",
+        "PRODPARAM_AMT_GOODS_PRICE",
+        "BUREAU_ACTIVE_SHARE",
+        "BUREAU_CARD_UTIL",
+        "BEHAV_INST_MAX_DPD_L2Y",
+        "DEMO_AGE",
+        "PRODPARAM_CREDIT_GOODS",
+        "BEHAV_INST_LATE_SHARE",
+        "BEHAV_INST_MAX_DPD_L6M",
+        "DEMO_REGION_RATING_CLIENT_W_CITY",
+        "DEMO_EDUCATION_LEVEL",
+        "DEMO_YEARS_SINCE_PHONE_CHANGE",
+        "BUREAU_CARD_ACTIVE",
+        "DEMO_FLOORSMAX_MEDI",
+        "BEHAV_INST_LATE_TREND",
+        "DEMO_YEARS_SINCE_ID_CHANGE",
+        "PRODPARAM_EXTRA_CREDIT",
+        "BEHAV_INST_DAYS_EARLY_MEAN",
+        "DEMO_ADDRESS_MISMATCH",
+        "BUREAU_BOTH_DEBT",
+        "PRODPARAM_FLAG_DOCUMENT_3",
+        "DEMO_YEARS_SINCE_REGISTRATION",
+        "PRODPARAM_AMT_ANNUITY",
+        "DEMO_OWN_CAR_AGE",
+        "DEMO_REG_CITY_NOT_LIVE_CITY",
+        "BUREAU_TOTAL_DEBT_INCOME"
+      ],
+      "woe": [
+        "DEMO_OCCUPATION_TYPE",
+        "DEMO_ORGANIZATION_TYPE",
+        "DEMO_CODE_GENDER",
+        "DEMO_NAME_FAMILY_STATUS"
+      ]
+    },
+    "logreg_woe": {
+      "model": "LogReg",
+      "raw": [],
+      "woe": [
+        "EXT_COMBINE_EXT_SCORE",
+        "EXT_SOURCE_1",
+        "PRODPARAM_CREDIT_TERM",
+        "BUREAU_DEBT_RATIO",
+        "DEMO_YEARS_EMPLOYED",
+        "BUREAU_BOTH_UTIL",
+        "BUREAU_COUNT_1Y",
+        "PRODPARAM_AMT_GOODS_PRICE",
+        "BUREAU_ACTIVE_SHARE",
+        "BUREAU_CARD_UTIL",
+        "BEHAV_INST_MAX_DPD_L2Y",
+        "DEMO_OCCUPATION_TYPE",
+        "DEMO_AGE",
+        "PRODPARAM_CREDIT_GOODS",
+        "BEHAV_INST_LATE_SHARE",
+        "BEHAV_INST_MAX_DPD_L6M",
+        "DEMO_ORGANIZATION_TYPE",
+        "DEMO_REGION_RATING_CLIENT_W_CITY",
+        "DEMO_EDUCATION_LEVEL",
+        "DEMO_YEARS_SINCE_PHONE_CHANGE",
+        "BUREAU_CARD_ACTIVE",
+        "DEMO_CODE_GENDER",
+        "DEMO_FLOORSMAX_MEDI",
+        "BEHAV_INST_LATE_TREND",
+        "DEMO_YEARS_SINCE_ID_CHANGE",
+        "PRODPARAM_EXTRA_CREDIT",
+        "BEHAV_INST_DAYS_EARLY_MEAN",
+        "DEMO_ADDRESS_MISMATCH",
+        "BUREAU_BOTH_DEBT",
+        "PRODPARAM_FLAG_DOCUMENT_3",
+        "DEMO_YEARS_SINCE_REGISTRATION",
+        "PRODPARAM_AMT_ANNUITY",
+        "DEMO_NAME_FAMILY_STATUS",
+        "DEMO_OWN_CAR_AGE",
+        "DEMO_REG_CITY_NOT_LIVE_CITY",
+        "BUREAU_TOTAL_DEBT_INCOME"
+      ]
+    },
+    "lgbm_raw": {
+      "model": "LightGBM",
+      "raw": [
+        "DEMO_AMT_INCOME_TOTAL",
+        "DEMO_REGION_POPULATION_RELATIVE",
+        "DEMO_OWN_CAR_AGE",
+        "DEMO_FLAG_EMP_PHONE",
+        "DEMO_FLAG_WORK_PHONE",
+        "DEMO_FLAG_PHONE",
+        "DEMO_FLAG_EMAIL",
+        "DEMO_CNT_FAM_MEMBERS",
+        "DEMO_REGION_RATING_CLIENT",
+        "DEMO_REGION_RATING_CLIENT_W_CITY",
+        "DEMO_REG_REGION_NOT_LIVE_REGION",
+        "DEMO_REG_REGION_NOT_WORK_REGION",
+        "DEMO_LIVE_REGION_NOT_WORK_REGION",
+        "DEMO_REG_CITY_NOT_LIVE_CITY",
+        "DEMO_REG_CITY_NOT_WORK_CITY",
+        "DEMO_LIVE_CITY_NOT_WORK_CITY",
+        "DEMO_APARTMENTS_AVG",
+        "DEMO_BASEMENTAREA_AVG",
+        "DEMO_YEARS_BEGINEXPLUATATION_AVG",
+        "DEMO_YEARS_BUILD_AVG",
+        "DEMO_COMMONAREA_AVG",
+        "DEMO_ELEVATORS_AVG",
+        "DEMO_ENTRANCES_AVG",
+        "DEMO_FLOORSMAX_AVG",
+        "DEMO_FLOORSMIN_AVG",
+        "DEMO_LANDAREA_AVG",
+        "DEMO_LIVINGAPARTMENTS_AVG",
+        "DEMO_LIVINGAREA_AVG",
+        "DEMO_NONLIVINGAPARTMENTS_AVG",
+        "DEMO_NONLIVINGAREA_AVG",
+        "DEMO_APARTMENTS_MODE",
+        "DEMO_BASEMENTAREA_MODE",
+        "DEMO_YEARS_BEGINEXPLUATATION_MODE",
+        "DEMO_YEARS_BUILD_MODE",
+        "DEMO_COMMONAREA_MODE",
+        "DEMO_ELEVATORS_MODE",
+        "DEMO_ENTRANCES_MODE",
+        "DEMO_FLOORSMAX_MODE",
+        "DEMO_FLOORSMIN_MODE",
+        "DEMO_LANDAREA_MODE",
+        "DEMO_LIVINGAPARTMENTS_MODE",
+        "DEMO_LIVINGAREA_MODE",
+        "DEMO_NONLIVINGAPARTMENTS_MODE",
+        "DEMO_NONLIVINGAREA_MODE",
+        "DEMO_APARTMENTS_MEDI",
+        "DEMO_BASEMENTAREA_MEDI",
+        "DEMO_YEARS_BEGINEXPLUATATION_MEDI",
+        "DEMO_YEARS_BUILD_MEDI",
+        "DEMO_COMMONAREA_MEDI",
+        "DEMO_ELEVATORS_MEDI",
+        "DEMO_ENTRANCES_MEDI",
+        "DEMO_FLOORSMAX_MEDI",
+        "DEMO_FLOORSMIN_MEDI",
+        "DEMO_LANDAREA_MEDI",
+        "DEMO_LIVINGAPARTMENTS_MEDI",
+        "DEMO_LIVINGAREA_MEDI",
+        "DEMO_NONLIVINGAPARTMENTS_MEDI",
+        "DEMO_NONLIVINGAREA_MEDI",
+        "DEMO_TOTALAREA_MODE",
+        "DEMO_OBS_30_CNT_SOCIAL_CIRCLE",
+        "DEMO_DEF_30_CNT_SOCIAL_CIRCLE",
+        "DEMO_OBS_60_CNT_SOCIAL_CIRCLE",
+        "DEMO_DEF_60_CNT_SOCIAL_CIRCLE",
+        "DEMO_DAYS_EMPLOYED_ANOM",
+        "DEMO_YEARS_EMPLOYED",
+        "DEMO_AGE",
+        "DEMO_EMPLOYED_AGE_RATIO",
+        "DEMO_YEARS_SINCE_REGISTRATION",
+        "DEMO_YEARS_SINCE_ID_CHANGE",
+        "DEMO_YEARS_SINCE_PHONE_CHANGE",
+        "DEMO_EDUCATION_LEVEL",
+        "DEMO_CHILDREN",
+        "DEMO_LIVES_WITH_PARENTS_OR_RENTS",
+        "DEMO_OWNS_CAR",
+        "DEMO_OWNS_HOME",
+        "DEMO_ADDRESS_MISMATCH",
+        "DEMO_INCOME_PER_PERSON",
+        "PRODPARAM_AMT_CREDIT",
+        "PRODPARAM_AMT_ANNUITY",
+        "PRODPARAM_AMT_GOODS_PRICE",
+        "PRODPARAM_HOUR_APPR_PROCESS_START",
+        "PRODPARAM_FLAG_DOCUMENT_3",
+        "PRODPARAM_FLAG_DOCUMENT_5",
+        "PRODPARAM_FLAG_DOCUMENT_6",
+        "PRODPARAM_FLAG_DOCUMENT_8",
+        "PRODPARAM_CREDIT_INCOME",
+        "PRODPARAM_ANNUITY_INCOME",
+        "PRODPARAM_CREDIT_GOODS",
+        "PRODPARAM_CREDIT_TERM",
+        "PRODPARAM_IS_REVOLVING",
+        "PRODPARAM_EXTRA_CREDIT",
+        "PRODPARAM_GOODS_TERM",
+        "PRODPARAM_GOODS_INCOME",
+        "PRODPARAM_CREDIT_TERM_CASH",
+        "EXT_SOURCE_1",
+        "EXT_SOURCE_2",
+        "EXT_SOURCE_3",
+        "EXT_MEAN",
+        "EXT_MIN",
+        "EXT_MAX",
+        "EXT_MISSING",
+        "EXT_LOW_COUNT",
+        "EXT_COMBINE_EXT_SCORE",
+        "BUREAU_AMT_REQ_CREDIT_BUREAU_HOUR",
+        "BUREAU_AMT_REQ_CREDIT_BUREAU_DAY",
+        "BUREAU_AMT_REQ_CREDIT_BUREAU_WEEK",
+        "BUREAU_AMT_REQ_CREDIT_BUREAU_MON",
+        "BUREAU_AMT_REQ_CREDIT_BUREAU_QRT",
+        "BUREAU_AMT_REQ_CREDIT_BUREAU_YEAR",
+        "BUREAU_COUNT",
+        "BUREAU_ACTIVE",
+        "BUREAU_ACTIVE_SHARE",
+        "BUREAU_DEBT",
+        "BUREAU_YEARS_SINCE_LAST",
+        "BUREAU_COUNT_1Y",
+        "BUREAU_COUNT_2Y",
+        "BUREAU_AMOUNT_1Y",
+        "BUREAU_AMOUNT_2Y",
+        "BUREAU_DEBT_RATIO",
+        "BUREAU_MAX_DPD_L3M",
+        "BUREAU_OVERDUE_L3M",
+        "BUREAU_MAX_DPD_L6M",
+        "BUREAU_OVERDUE_L6M",
+        "BUREAU_MAX_DPD_L12M",
+        "BUREAU_OVERDUE_L12M",
+        "BUREAU_MAX_DPD_L2Y",
+        "BUREAU_MAX_DPD_L5Y",
+        "BUREAU_DPD_NOW",
+        "BUREAU_CONSUMER_ACTIVE",
+        "BUREAU_CONSUMER_DEBT",
+        "BUREAU_CONSUMER_UTIL",
+        "BUREAU_CARD_ACTIVE",
+        "BUREAU_CARD_DEBT",
+        "BUREAU_CARD_UTIL",
+        "BUREAU_BOTH_ACTIVE",
+        "BUREAU_BOTH_DEBT",
+        "BUREAU_BOTH_UTIL",
+        "BUREAU_NO_BUREAU",
+        "BUREAU_TOTAL_DEBT_INCOME",
+        "BUREAU_NEW_LOAN_SHARE",
+        "BEHAV_INST_COUNT",
+        "BEHAV_INST_LATE_SHARE",
+        "BEHAV_INST_LATE30_SHARE",
+        "BEHAV_INST_DPD_MEAN",
+        "BEHAV_INST_MAX_DPD",
+        "BEHAV_INST_DAYS_EARLY_MEAN",
+        "BEHAV_INST_UNDERPAID_SHARE",
+        "BEHAV_INST_UNPAID_RATIO",
+        "BEHAV_INST_LATE_SHARE_L3M",
+        "BEHAV_INST_MAX_DPD_L3M",
+        "BEHAV_INST_LATE_SHARE_L6M",
+        "BEHAV_INST_MAX_DPD_L6M",
+        "BEHAV_INST_LATE_SHARE_L12M",
+        "BEHAV_INST_MAX_DPD_L12M",
+        "BEHAV_INST_LATE_SHARE_L2Y",
+        "BEHAV_INST_MAX_DPD_L2Y",
+        "BEHAV_INST_YEARS_SINCE_LATE",
+        "BEHAV_INST_LATE_TREND",
+        "BEHAV_NO_INSTALLMENTS",
+        "DEMO_CODE_GENDER",
+        "DEMO_NAME_TYPE_SUITE",
+        "DEMO_NAME_INCOME_TYPE",
+        "DEMO_NAME_FAMILY_STATUS",
+        "DEMO_NAME_HOUSING_TYPE",
+        "DEMO_OCCUPATION_TYPE",
+        "DEMO_ORGANIZATION_TYPE",
+        "DEMO_FONDKAPREMONT_MODE",
+        "DEMO_HOUSETYPE_MODE",
+        "DEMO_WALLSMATERIAL_MODE",
+        "DEMO_EMERGENCYSTATE_MODE",
+        "PRODPARAM_WEEKDAY_APPR_PROCESS_START"
+      ],
+      "woe": []
+    },
+    "lgbm_woe": {
+      "model": "LightGBM",
+      "raw": [],
+      "woe": [
+        "DEMO_AMT_INCOME_TOTAL",
+        "DEMO_REGION_POPULATION_RELATIVE",
+        "DEMO_OWN_CAR_AGE",
+        "DEMO_FLAG_EMP_PHONE",
+        "DEMO_FLAG_WORK_PHONE",
+        "DEMO_FLAG_PHONE",
+        "DEMO_FLAG_EMAIL",
+        "DEMO_CNT_FAM_MEMBERS",
+        "DEMO_REGION_RATING_CLIENT",
+        "DEMO_REGION_RATING_CLIENT_W_CITY",
+        "DEMO_REG_REGION_NOT_LIVE_REGION",
+        "DEMO_REG_REGION_NOT_WORK_REGION",
+        "DEMO_LIVE_REGION_NOT_WORK_REGION",
+        "DEMO_REG_CITY_NOT_LIVE_CITY",
+        "DEMO_REG_CITY_NOT_WORK_CITY",
+        "DEMO_LIVE_CITY_NOT_WORK_CITY",
+        "DEMO_APARTMENTS_AVG",
+        "DEMO_BASEMENTAREA_AVG",
+        "DEMO_YEARS_BEGINEXPLUATATION_AVG",
+        "DEMO_YEARS_BUILD_AVG",
+        "DEMO_COMMONAREA_AVG",
+        "DEMO_ELEVATORS_AVG",
+        "DEMO_ENTRANCES_AVG",
+        "DEMO_FLOORSMAX_AVG",
+        "DEMO_FLOORSMIN_AVG",
+        "DEMO_LANDAREA_AVG",
+        "DEMO_LIVINGAPARTMENTS_AVG",
+        "DEMO_LIVINGAREA_AVG",
+        "DEMO_NONLIVINGAPARTMENTS_AVG",
+        "DEMO_NONLIVINGAREA_AVG",
+        "DEMO_APARTMENTS_MODE",
+        "DEMO_BASEMENTAREA_MODE",
+        "DEMO_YEARS_BEGINEXPLUATATION_MODE",
+        "DEMO_YEARS_BUILD_MODE",
+        "DEMO_COMMONAREA_MODE",
+        "DEMO_ELEVATORS_MODE",
+        "DEMO_ENTRANCES_MODE",
+        "DEMO_FLOORSMAX_MODE",
+        "DEMO_FLOORSMIN_MODE",
+        "DEMO_LANDAREA_MODE",
+        "DEMO_LIVINGAPARTMENTS_MODE",
+        "DEMO_LIVINGAREA_MODE",
+        "DEMO_NONLIVINGAPARTMENTS_MODE",
+        "DEMO_NONLIVINGAREA_MODE",
+        "DEMO_APARTMENTS_MEDI",
+        "DEMO_BASEMENTAREA_MEDI",
+        "DEMO_YEARS_BEGINEXPLUATATION_MEDI",
+        "DEMO_YEARS_BUILD_MEDI",
+        "DEMO_COMMONAREA_MEDI",
+        "DEMO_ELEVATORS_MEDI",
+        "DEMO_ENTRANCES_MEDI",
+        "DEMO_FLOORSMAX_MEDI",
+        "DEMO_FLOORSMIN_MEDI",
+        "DEMO_LANDAREA_MEDI",
+        "DEMO_LIVINGAPARTMENTS_MEDI",
+        "DEMO_LIVINGAREA_MEDI",
+        "DEMO_NONLIVINGAPARTMENTS_MEDI",
+        "DEMO_NONLIVINGAREA_MEDI",
+        "DEMO_TOTALAREA_MODE",
+        "DEMO_OBS_30_CNT_SOCIAL_CIRCLE",
+        "DEMO_DEF_30_CNT_SOCIAL_CIRCLE",
+        "DEMO_OBS_60_CNT_SOCIAL_CIRCLE",
+        "DEMO_DEF_60_CNT_SOCIAL_CIRCLE",
+        "DEMO_DAYS_EMPLOYED_ANOM",
+        "DEMO_YEARS_EMPLOYED",
+        "DEMO_AGE",
+        "DEMO_EMPLOYED_AGE_RATIO",
+        "DEMO_YEARS_SINCE_REGISTRATION",
+        "DEMO_YEARS_SINCE_ID_CHANGE",
+        "DEMO_YEARS_SINCE_PHONE_CHANGE",
+        "DEMO_EDUCATION_LEVEL",
+        "DEMO_CHILDREN",
+        "DEMO_LIVES_WITH_PARENTS_OR_RENTS",
+        "DEMO_OWNS_CAR",
+        "DEMO_OWNS_HOME",
+        "DEMO_ADDRESS_MISMATCH",
+        "DEMO_INCOME_PER_PERSON",
+        "PRODPARAM_AMT_CREDIT",
+        "PRODPARAM_AMT_ANNUITY",
+        "PRODPARAM_AMT_GOODS_PRICE",
+        "PRODPARAM_HOUR_APPR_PROCESS_START",
+        "PRODPARAM_FLAG_DOCUMENT_3",
+        "PRODPARAM_FLAG_DOCUMENT_5",
+        "PRODPARAM_FLAG_DOCUMENT_6",
+        "PRODPARAM_FLAG_DOCUMENT_8",
+        "PRODPARAM_CREDIT_INCOME",
+        "PRODPARAM_ANNUITY_INCOME",
+        "PRODPARAM_CREDIT_GOODS",
+        "PRODPARAM_CREDIT_TERM",
+        "PRODPARAM_IS_REVOLVING",
+        "PRODPARAM_EXTRA_CREDIT",
+        "PRODPARAM_GOODS_TERM",
+        "PRODPARAM_GOODS_INCOME",
+        "PRODPARAM_CREDIT_TERM_CASH",
+        "EXT_SOURCE_1",
+        "EXT_SOURCE_2",
+        "EXT_SOURCE_3",
+        "EXT_MEAN",
+        "EXT_MIN",
+        "EXT_MAX",
+        "EXT_MISSING",
+        "EXT_LOW_COUNT",
+        "EXT_COMBINE_EXT_SCORE",
+        "BUREAU_AMT_REQ_CREDIT_BUREAU_HOUR",
+        "BUREAU_AMT_REQ_CREDIT_BUREAU_DAY",
+        "BUREAU_AMT_REQ_CREDIT_BUREAU_WEEK",
+        "BUREAU_AMT_REQ_CREDIT_BUREAU_MON",
+        "BUREAU_AMT_REQ_CREDIT_BUREAU_QRT",
+        "BUREAU_AMT_REQ_CREDIT_BUREAU_YEAR",
+        "BUREAU_COUNT",
+        "BUREAU_ACTIVE",
+        "BUREAU_ACTIVE_SHARE",
+        "BUREAU_DEBT",
+        "BUREAU_YEARS_SINCE_LAST",
+        "BUREAU_COUNT_1Y",
+        "BUREAU_COUNT_2Y",
+        "BUREAU_AMOUNT_1Y",
+        "BUREAU_AMOUNT_2Y",
+        "BUREAU_DEBT_RATIO",
+        "BUREAU_MAX_DPD_L3M",
+        "BUREAU_OVERDUE_L3M",
+        "BUREAU_MAX_DPD_L6M",
+        "BUREAU_OVERDUE_L6M",
+        "BUREAU_MAX_DPD_L12M",
+        "BUREAU_OVERDUE_L12M",
+        "BUREAU_MAX_DPD_L2Y",
+        "BUREAU_MAX_DPD_L5Y",
+        "BUREAU_DPD_NOW",
+        "BUREAU_CONSUMER_ACTIVE",
+        "BUREAU_CONSUMER_DEBT",
+        "BUREAU_CONSUMER_UTIL",
+        "BUREAU_CARD_ACTIVE",
+        "BUREAU_CARD_DEBT",
+        "BUREAU_CARD_UTIL",
+        "BUREAU_BOTH_ACTIVE",
+        "BUREAU_BOTH_DEBT",
+        "BUREAU_BOTH_UTIL",
+        "BUREAU_NO_BUREAU",
+        "BUREAU_TOTAL_DEBT_INCOME",
+        "BUREAU_NEW_LOAN_SHARE",
+        "BEHAV_INST_COUNT",
+        "BEHAV_INST_LATE_SHARE",
+        "BEHAV_INST_LATE30_SHARE",
+        "BEHAV_INST_DPD_MEAN",
+        "BEHAV_INST_MAX_DPD",
+        "BEHAV_INST_DAYS_EARLY_MEAN",
+        "BEHAV_INST_UNDERPAID_SHARE",
+        "BEHAV_INST_UNPAID_RATIO",
+        "BEHAV_INST_LATE_SHARE_L3M",
+        "BEHAV_INST_MAX_DPD_L3M",
+        "BEHAV_INST_LATE_SHARE_L6M",
+        "BEHAV_INST_MAX_DPD_L6M",
+        "BEHAV_INST_LATE_SHARE_L12M",
+        "BEHAV_INST_MAX_DPD_L12M",
+        "BEHAV_INST_LATE_SHARE_L2Y",
+        "BEHAV_INST_MAX_DPD_L2Y",
+        "BEHAV_INST_YEARS_SINCE_LATE",
+        "BEHAV_INST_LATE_TREND",
+        "BEHAV_NO_INSTALLMENTS",
+        "DEMO_CODE_GENDER",
+        "DEMO_NAME_TYPE_SUITE",
+        "DEMO_NAME_INCOME_TYPE",
+        "DEMO_NAME_FAMILY_STATUS",
+        "DEMO_NAME_HOUSING_TYPE",
+        "DEMO_OCCUPATION_TYPE",
+        "DEMO_ORGANIZATION_TYPE",
+        "DEMO_FONDKAPREMONT_MODE",
+        "DEMO_HOUSETYPE_MODE",
+        "DEMO_WALLSMATERIAL_MODE",
+        "DEMO_EMERGENCYSTATE_MODE",
+        "PRODPARAM_WEEKDAY_APPR_PROCESS_START"
+      ]
+    },
+    "pillar_raw": {
+      "model": "Stacked LightGBM + LogReg",
+      "raw": [
+        "DEMO_AMT_INCOME_TOTAL",
+        "DEMO_REGION_POPULATION_RELATIVE",
+        "DEMO_OWN_CAR_AGE",
+        "DEMO_FLAG_EMP_PHONE",
+        "DEMO_FLAG_WORK_PHONE",
+        "DEMO_FLAG_PHONE",
+        "DEMO_FLAG_EMAIL",
+        "DEMO_CNT_FAM_MEMBERS",
+        "DEMO_REGION_RATING_CLIENT",
+        "DEMO_REGION_RATING_CLIENT_W_CITY",
+        "DEMO_REG_REGION_NOT_LIVE_REGION",
+        "DEMO_REG_REGION_NOT_WORK_REGION",
+        "DEMO_LIVE_REGION_NOT_WORK_REGION",
+        "DEMO_REG_CITY_NOT_LIVE_CITY",
+        "DEMO_REG_CITY_NOT_WORK_CITY",
+        "DEMO_LIVE_CITY_NOT_WORK_CITY",
+        "DEMO_APARTMENTS_AVG",
+        "DEMO_BASEMENTAREA_AVG",
+        "DEMO_YEARS_BEGINEXPLUATATION_AVG",
+        "DEMO_YEARS_BUILD_AVG",
+        "DEMO_COMMONAREA_AVG",
+        "DEMO_ELEVATORS_AVG",
+        "DEMO_ENTRANCES_AVG",
+        "DEMO_FLOORSMAX_AVG",
+        "DEMO_FLOORSMIN_AVG",
+        "DEMO_LANDAREA_AVG",
+        "DEMO_LIVINGAPARTMENTS_AVG",
+        "DEMO_LIVINGAREA_AVG",
+        "DEMO_NONLIVINGAPARTMENTS_AVG",
+        "DEMO_NONLIVINGAREA_AVG",
+        "DEMO_APARTMENTS_MODE",
+        "DEMO_BASEMENTAREA_MODE",
+        "DEMO_YEARS_BEGINEXPLUATATION_MODE",
+        "DEMO_YEARS_BUILD_MODE",
+        "DEMO_COMMONAREA_MODE",
+        "DEMO_ELEVATORS_MODE",
+        "DEMO_ENTRANCES_MODE",
+        "DEMO_FLOORSMAX_MODE",
+        "DEMO_FLOORSMIN_MODE",
+        "DEMO_LANDAREA_MODE",
+        "DEMO_LIVINGAPARTMENTS_MODE",
+        "DEMO_LIVINGAREA_MODE",
+        "DEMO_NONLIVINGAPARTMENTS_MODE",
+        "DEMO_NONLIVINGAREA_MODE",
+        "DEMO_APARTMENTS_MEDI",
+        "DEMO_BASEMENTAREA_MEDI",
+        "DEMO_YEARS_BEGINEXPLUATATION_MEDI",
+        "DEMO_YEARS_BUILD_MEDI",
+        "DEMO_COMMONAREA_MEDI",
+        "DEMO_ELEVATORS_MEDI",
+        "DEMO_ENTRANCES_MEDI",
+        "DEMO_FLOORSMAX_MEDI",
+        "DEMO_FLOORSMIN_MEDI",
+        "DEMO_LANDAREA_MEDI",
+        "DEMO_LIVINGAPARTMENTS_MEDI",
+        "DEMO_LIVINGAREA_MEDI",
+        "DEMO_NONLIVINGAPARTMENTS_MEDI",
+        "DEMO_NONLIVINGAREA_MEDI",
+        "DEMO_TOTALAREA_MODE",
+        "DEMO_OBS_30_CNT_SOCIAL_CIRCLE",
+        "DEMO_DEF_30_CNT_SOCIAL_CIRCLE",
+        "DEMO_OBS_60_CNT_SOCIAL_CIRCLE",
+        "DEMO_DEF_60_CNT_SOCIAL_CIRCLE",
+        "DEMO_DAYS_EMPLOYED_ANOM",
+        "DEMO_YEARS_EMPLOYED",
+        "DEMO_AGE",
+        "DEMO_EMPLOYED_AGE_RATIO",
+        "DEMO_YEARS_SINCE_REGISTRATION",
+        "DEMO_YEARS_SINCE_ID_CHANGE",
+        "DEMO_YEARS_SINCE_PHONE_CHANGE",
+        "DEMO_EDUCATION_LEVEL",
+        "DEMO_CHILDREN",
+        "DEMO_LIVES_WITH_PARENTS_OR_RENTS",
+        "DEMO_OWNS_CAR",
+        "DEMO_OWNS_HOME",
+        "DEMO_ADDRESS_MISMATCH",
+        "DEMO_INCOME_PER_PERSON",
+        "PRODPARAM_AMT_CREDIT",
+        "PRODPARAM_AMT_ANNUITY",
+        "PRODPARAM_AMT_GOODS_PRICE",
+        "PRODPARAM_HOUR_APPR_PROCESS_START",
+        "PRODPARAM_FLAG_DOCUMENT_3",
+        "PRODPARAM_FLAG_DOCUMENT_5",
+        "PRODPARAM_FLAG_DOCUMENT_6",
+        "PRODPARAM_FLAG_DOCUMENT_8",
+        "PRODPARAM_CREDIT_INCOME",
+        "PRODPARAM_ANNUITY_INCOME",
+        "PRODPARAM_CREDIT_GOODS",
+        "PRODPARAM_CREDIT_TERM",
+        "PRODPARAM_IS_REVOLVING",
+        "PRODPARAM_EXTRA_CREDIT",
+        "PRODPARAM_GOODS_TERM",
+        "PRODPARAM_GOODS_INCOME",
+        "PRODPARAM_CREDIT_TERM_CASH",
+        "EXT_SOURCE_1",
+        "EXT_SOURCE_2",
+        "EXT_SOURCE_3",
+        "EXT_MEAN",
+        "EXT_MIN",
+        "EXT_MAX",
+        "EXT_MISSING",
+        "EXT_LOW_COUNT",
+        "EXT_COMBINE_EXT_SCORE",
+        "BUREAU_AMT_REQ_CREDIT_BUREAU_HOUR",
+        "BUREAU_AMT_REQ_CREDIT_BUREAU_DAY",
+        "BUREAU_AMT_REQ_CREDIT_BUREAU_WEEK",
+        "BUREAU_AMT_REQ_CREDIT_BUREAU_MON",
+        "BUREAU_AMT_REQ_CREDIT_BUREAU_QRT",
+        "BUREAU_AMT_REQ_CREDIT_BUREAU_YEAR",
+        "BUREAU_COUNT",
+        "BUREAU_ACTIVE",
+        "BUREAU_ACTIVE_SHARE",
+        "BUREAU_DEBT",
+        "BUREAU_YEARS_SINCE_LAST",
+        "BUREAU_COUNT_1Y",
+        "BUREAU_COUNT_2Y",
+        "BUREAU_AMOUNT_1Y",
+        "BUREAU_AMOUNT_2Y",
+        "BUREAU_DEBT_RATIO",
+        "BUREAU_MAX_DPD_L3M",
+        "BUREAU_OVERDUE_L3M",
+        "BUREAU_MAX_DPD_L6M",
+        "BUREAU_OVERDUE_L6M",
+        "BUREAU_MAX_DPD_L12M",
+        "BUREAU_OVERDUE_L12M",
+        "BUREAU_MAX_DPD_L2Y",
+        "BUREAU_MAX_DPD_L5Y",
+        "BUREAU_DPD_NOW",
+        "BUREAU_CONSUMER_ACTIVE",
+        "BUREAU_CONSUMER_DEBT",
+        "BUREAU_CONSUMER_UTIL",
+        "BUREAU_CARD_ACTIVE",
+        "BUREAU_CARD_DEBT",
+        "BUREAU_CARD_UTIL",
+        "BUREAU_BOTH_ACTIVE",
+        "BUREAU_BOTH_DEBT",
+        "BUREAU_BOTH_UTIL",
+        "BUREAU_NO_BUREAU",
+        "BUREAU_TOTAL_DEBT_INCOME",
+        "BUREAU_NEW_LOAN_SHARE",
+        "BEHAV_INST_COUNT",
+        "BEHAV_INST_LATE_SHARE",
+        "BEHAV_INST_LATE30_SHARE",
+        "BEHAV_INST_DPD_MEAN",
+        "BEHAV_INST_MAX_DPD",
+        "BEHAV_INST_DAYS_EARLY_MEAN",
+        "BEHAV_INST_UNDERPAID_SHARE",
+        "BEHAV_INST_UNPAID_RATIO",
+        "BEHAV_INST_LATE_SHARE_L3M",
+        "BEHAV_INST_MAX_DPD_L3M",
+        "BEHAV_INST_LATE_SHARE_L6M",
+        "BEHAV_INST_MAX_DPD_L6M",
+        "BEHAV_INST_LATE_SHARE_L12M",
+        "BEHAV_INST_MAX_DPD_L12M",
+        "BEHAV_INST_LATE_SHARE_L2Y",
+        "BEHAV_INST_MAX_DPD_L2Y",
+        "BEHAV_INST_YEARS_SINCE_LATE",
+        "BEHAV_INST_LATE_TREND",
+        "BEHAV_NO_INSTALLMENTS",
+        "DEMO_CODE_GENDER",
+        "DEMO_NAME_TYPE_SUITE",
+        "DEMO_NAME_INCOME_TYPE",
+        "DEMO_NAME_FAMILY_STATUS",
+        "DEMO_NAME_HOUSING_TYPE",
+        "DEMO_OCCUPATION_TYPE",
+        "DEMO_ORGANIZATION_TYPE",
+        "DEMO_FONDKAPREMONT_MODE",
+        "DEMO_HOUSETYPE_MODE",
+        "DEMO_WALLSMATERIAL_MODE",
+        "DEMO_EMERGENCYSTATE_MODE",
+        "PRODPARAM_WEEKDAY_APPR_PROCESS_START"
+      ],
+      "woe": []
+    },
+    "pillar_woe": {
+      "model": "Stacked LightGBM + LogReg",
+      "raw": [],
+      "woe": [
+        "DEMO_AMT_INCOME_TOTAL",
+        "DEMO_REGION_POPULATION_RELATIVE",
+        "DEMO_OWN_CAR_AGE",
+        "DEMO_FLAG_EMP_PHONE",
+        "DEMO_FLAG_WORK_PHONE",
+        "DEMO_FLAG_PHONE",
+        "DEMO_FLAG_EMAIL",
+        "DEMO_CNT_FAM_MEMBERS",
+        "DEMO_REGION_RATING_CLIENT",
+        "DEMO_REGION_RATING_CLIENT_W_CITY",
+        "DEMO_REG_REGION_NOT_LIVE_REGION",
+        "DEMO_REG_REGION_NOT_WORK_REGION",
+        "DEMO_LIVE_REGION_NOT_WORK_REGION",
+        "DEMO_REG_CITY_NOT_LIVE_CITY",
+        "DEMO_REG_CITY_NOT_WORK_CITY",
+        "DEMO_LIVE_CITY_NOT_WORK_CITY",
+        "DEMO_APARTMENTS_AVG",
+        "DEMO_BASEMENTAREA_AVG",
+        "DEMO_YEARS_BEGINEXPLUATATION_AVG",
+        "DEMO_YEARS_BUILD_AVG",
+        "DEMO_COMMONAREA_AVG",
+        "DEMO_ELEVATORS_AVG",
+        "DEMO_ENTRANCES_AVG",
+        "DEMO_FLOORSMAX_AVG",
+        "DEMO_FLOORSMIN_AVG",
+        "DEMO_LANDAREA_AVG",
+        "DEMO_LIVINGAPARTMENTS_AVG",
+        "DEMO_LIVINGAREA_AVG",
+        "DEMO_NONLIVINGAPARTMENTS_AVG",
+        "DEMO_NONLIVINGAREA_AVG",
+        "DEMO_APARTMENTS_MODE",
+        "DEMO_BASEMENTAREA_MODE",
+        "DEMO_YEARS_BEGINEXPLUATATION_MODE",
+        "DEMO_YEARS_BUILD_MODE",
+        "DEMO_COMMONAREA_MODE",
+        "DEMO_ELEVATORS_MODE",
+        "DEMO_ENTRANCES_MODE",
+        "DEMO_FLOORSMAX_MODE",
+        "DEMO_FLOORSMIN_MODE",
+        "DEMO_LANDAREA_MODE",
+        "DEMO_LIVINGAPARTMENTS_MODE",
+        "DEMO_LIVINGAREA_MODE",
+        "DEMO_NONLIVINGAPARTMENTS_MODE",
+        "DEMO_NONLIVINGAREA_MODE",
+        "DEMO_APARTMENTS_MEDI",
+        "DEMO_BASEMENTAREA_MEDI",
+        "DEMO_YEARS_BEGINEXPLUATATION_MEDI",
+        "DEMO_YEARS_BUILD_MEDI",
+        "DEMO_COMMONAREA_MEDI",
+        "DEMO_ELEVATORS_MEDI",
+        "DEMO_ENTRANCES_MEDI",
+        "DEMO_FLOORSMAX_MEDI",
+        "DEMO_FLOORSMIN_MEDI",
+        "DEMO_LANDAREA_MEDI",
+        "DEMO_LIVINGAPARTMENTS_MEDI",
+        "DEMO_LIVINGAREA_MEDI",
+        "DEMO_NONLIVINGAPARTMENTS_MEDI",
+        "DEMO_NONLIVINGAREA_MEDI",
+        "DEMO_TOTALAREA_MODE",
+        "DEMO_OBS_30_CNT_SOCIAL_CIRCLE",
+        "DEMO_DEF_30_CNT_SOCIAL_CIRCLE",
+        "DEMO_OBS_60_CNT_SOCIAL_CIRCLE",
+        "DEMO_DEF_60_CNT_SOCIAL_CIRCLE",
+        "DEMO_DAYS_EMPLOYED_ANOM",
+        "DEMO_YEARS_EMPLOYED",
+        "DEMO_AGE",
+        "DEMO_EMPLOYED_AGE_RATIO",
+        "DEMO_YEARS_SINCE_REGISTRATION",
+        "DEMO_YEARS_SINCE_ID_CHANGE",
+        "DEMO_YEARS_SINCE_PHONE_CHANGE",
+        "DEMO_EDUCATION_LEVEL",
+        "DEMO_CHILDREN",
+        "DEMO_LIVES_WITH_PARENTS_OR_RENTS",
+        "DEMO_OWNS_CAR",
+        "DEMO_OWNS_HOME",
+        "DEMO_ADDRESS_MISMATCH",
+        "DEMO_INCOME_PER_PERSON",
+        "PRODPARAM_AMT_CREDIT",
+        "PRODPARAM_AMT_ANNUITY",
+        "PRODPARAM_AMT_GOODS_PRICE",
+        "PRODPARAM_HOUR_APPR_PROCESS_START",
+        "PRODPARAM_FLAG_DOCUMENT_3",
+        "PRODPARAM_FLAG_DOCUMENT_5",
+        "PRODPARAM_FLAG_DOCUMENT_6",
+        "PRODPARAM_FLAG_DOCUMENT_8",
+        "PRODPARAM_CREDIT_INCOME",
+        "PRODPARAM_ANNUITY_INCOME",
+        "PRODPARAM_CREDIT_GOODS",
+        "PRODPARAM_CREDIT_TERM",
+        "PRODPARAM_IS_REVOLVING",
+        "PRODPARAM_EXTRA_CREDIT",
+        "PRODPARAM_GOODS_TERM",
+        "PRODPARAM_GOODS_INCOME",
+        "PRODPARAM_CREDIT_TERM_CASH",
+        "EXT_SOURCE_1",
+        "EXT_SOURCE_2",
+        "EXT_SOURCE_3",
+        "EXT_MEAN",
+        "EXT_MIN",
+        "EXT_MAX",
+        "EXT_MISSING",
+        "EXT_LOW_COUNT",
+        "EXT_COMBINE_EXT_SCORE",
+        "BUREAU_AMT_REQ_CREDIT_BUREAU_HOUR",
+        "BUREAU_AMT_REQ_CREDIT_BUREAU_DAY",
+        "BUREAU_AMT_REQ_CREDIT_BUREAU_WEEK",
+        "BUREAU_AMT_REQ_CREDIT_BUREAU_MON",
+        "BUREAU_AMT_REQ_CREDIT_BUREAU_QRT",
+        "BUREAU_AMT_REQ_CREDIT_BUREAU_YEAR",
+        "BUREAU_COUNT",
+        "BUREAU_ACTIVE",
+        "BUREAU_ACTIVE_SHARE",
+        "BUREAU_DEBT",
+        "BUREAU_YEARS_SINCE_LAST",
+        "BUREAU_COUNT_1Y",
+        "BUREAU_COUNT_2Y",
+        "BUREAU_AMOUNT_1Y",
+        "BUREAU_AMOUNT_2Y",
+        "BUREAU_DEBT_RATIO",
+        "BUREAU_MAX_DPD_L3M",
+        "BUREAU_OVERDUE_L3M",
+        "BUREAU_MAX_DPD_L6M",
+        "BUREAU_OVERDUE_L6M",
+        "BUREAU_MAX_DPD_L12M",
+        "BUREAU_OVERDUE_L12M",
+        "BUREAU_MAX_DPD_L2Y",
+        "BUREAU_MAX_DPD_L5Y",
+        "BUREAU_DPD_NOW",
+        "BUREAU_CONSUMER_ACTIVE",
+        "BUREAU_CONSUMER_DEBT",
+        "BUREAU_CONSUMER_UTIL",
+        "BUREAU_CARD_ACTIVE",
+        "BUREAU_CARD_DEBT",
+        "BUREAU_CARD_UTIL",
+        "BUREAU_BOTH_ACTIVE",
+        "BUREAU_BOTH_DEBT",
+        "BUREAU_BOTH_UTIL",
+        "BUREAU_NO_BUREAU",
+        "BUREAU_TOTAL_DEBT_INCOME",
+        "BUREAU_NEW_LOAN_SHARE",
+        "BEHAV_INST_COUNT",
+        "BEHAV_INST_LATE_SHARE",
+        "BEHAV_INST_LATE30_SHARE",
+        "BEHAV_INST_DPD_MEAN",
+        "BEHAV_INST_MAX_DPD",
+        "BEHAV_INST_DAYS_EARLY_MEAN",
+        "BEHAV_INST_UNDERPAID_SHARE",
+        "BEHAV_INST_UNPAID_RATIO",
+        "BEHAV_INST_LATE_SHARE_L3M",
+        "BEHAV_INST_MAX_DPD_L3M",
+        "BEHAV_INST_LATE_SHARE_L6M",
+        "BEHAV_INST_MAX_DPD_L6M",
+        "BEHAV_INST_LATE_SHARE_L12M",
+        "BEHAV_INST_MAX_DPD_L12M",
+        "BEHAV_INST_LATE_SHARE_L2Y",
+        "BEHAV_INST_MAX_DPD_L2Y",
+        "BEHAV_INST_YEARS_SINCE_LATE",
+        "BEHAV_INST_LATE_TREND",
+        "BEHAV_NO_INSTALLMENTS",
+        "DEMO_CODE_GENDER",
+        "DEMO_NAME_TYPE_SUITE",
+        "DEMO_NAME_INCOME_TYPE",
+        "DEMO_NAME_FAMILY_STATUS",
+        "DEMO_NAME_HOUSING_TYPE",
+        "DEMO_OCCUPATION_TYPE",
+        "DEMO_ORGANIZATION_TYPE",
+        "DEMO_FONDKAPREMONT_MODE",
+        "DEMO_HOUSETYPE_MODE",
+        "DEMO_WALLSMATERIAL_MODE",
+        "DEMO_EMERGENCYSTATE_MODE",
+        "PRODPARAM_WEEKDAY_APPR_PROCESS_START"
+      ]
+    }
+  },
+  "pillars": {
+    "DEMO": [
+      "DEMO_CODE_GENDER",
+      "DEMO_AMT_INCOME_TOTAL",
+      "DEMO_NAME_TYPE_SUITE",
+      "DEMO_NAME_INCOME_TYPE",
+      "DEMO_NAME_FAMILY_STATUS",
+      "DEMO_NAME_HOUSING_TYPE",
+      "DEMO_REGION_POPULATION_RELATIVE",
+      "DEMO_OWN_CAR_AGE",
+      "DEMO_FLAG_EMP_PHONE",
+      "DEMO_FLAG_WORK_PHONE",
+      "DEMO_FLAG_PHONE",
+      "DEMO_FLAG_EMAIL",
+      "DEMO_OCCUPATION_TYPE",
+      "DEMO_CNT_FAM_MEMBERS",
+      "DEMO_REGION_RATING_CLIENT",
+      "DEMO_REGION_RATING_CLIENT_W_CITY",
+      "DEMO_REG_REGION_NOT_LIVE_REGION",
+      "DEMO_REG_REGION_NOT_WORK_REGION",
+      "DEMO_LIVE_REGION_NOT_WORK_REGION",
+      "DEMO_REG_CITY_NOT_LIVE_CITY",
+      "DEMO_REG_CITY_NOT_WORK_CITY",
+      "DEMO_LIVE_CITY_NOT_WORK_CITY",
+      "DEMO_ORGANIZATION_TYPE",
+      "DEMO_APARTMENTS_AVG",
+      "DEMO_BASEMENTAREA_AVG",
+      "DEMO_YEARS_BEGINEXPLUATATION_AVG",
+      "DEMO_YEARS_BUILD_AVG",
+      "DEMO_COMMONAREA_AVG",
+      "DEMO_ELEVATORS_AVG",
+      "DEMO_ENTRANCES_AVG",
+      "DEMO_FLOORSMAX_AVG",
+      "DEMO_FLOORSMIN_AVG",
+      "DEMO_LANDAREA_AVG",
+      "DEMO_LIVINGAPARTMENTS_AVG",
+      "DEMO_LIVINGAREA_AVG",
+      "DEMO_NONLIVINGAPARTMENTS_AVG",
+      "DEMO_NONLIVINGAREA_AVG",
+      "DEMO_APARTMENTS_MODE",
+      "DEMO_BASEMENTAREA_MODE",
+      "DEMO_YEARS_BEGINEXPLUATATION_MODE",
+      "DEMO_YEARS_BUILD_MODE",
+      "DEMO_COMMONAREA_MODE",
+      "DEMO_ELEVATORS_MODE",
+      "DEMO_ENTRANCES_MODE",
+      "DEMO_FLOORSMAX_MODE",
+      "DEMO_FLOORSMIN_MODE",
+      "DEMO_LANDAREA_MODE",
+      "DEMO_LIVINGAPARTMENTS_MODE",
+      "DEMO_LIVINGAREA_MODE",
+      "DEMO_NONLIVINGAPARTMENTS_MODE",
+      "DEMO_NONLIVINGAREA_MODE",
+      "DEMO_APARTMENTS_MEDI",
+      "DEMO_BASEMENTAREA_MEDI",
+      "DEMO_YEARS_BEGINEXPLUATATION_MEDI",
+      "DEMO_YEARS_BUILD_MEDI",
+      "DEMO_COMMONAREA_MEDI",
+      "DEMO_ELEVATORS_MEDI",
+      "DEMO_ENTRANCES_MEDI",
+      "DEMO_FLOORSMAX_MEDI",
+      "DEMO_FLOORSMIN_MEDI",
+      "DEMO_LANDAREA_MEDI",
+      "DEMO_LIVINGAPARTMENTS_MEDI",
+      "DEMO_LIVINGAREA_MEDI",
+      "DEMO_NONLIVINGAPARTMENTS_MEDI",
+      "DEMO_NONLIVINGAREA_MEDI",
+      "DEMO_FONDKAPREMONT_MODE",
+      "DEMO_HOUSETYPE_MODE",
+      "DEMO_TOTALAREA_MODE",
+      "DEMO_WALLSMATERIAL_MODE",
+      "DEMO_EMERGENCYSTATE_MODE",
+      "DEMO_OBS_30_CNT_SOCIAL_CIRCLE",
+      "DEMO_DEF_30_CNT_SOCIAL_CIRCLE",
+      "DEMO_OBS_60_CNT_SOCIAL_CIRCLE",
+      "DEMO_DEF_60_CNT_SOCIAL_CIRCLE",
+      "DEMO_DAYS_EMPLOYED_ANOM",
+      "DEMO_YEARS_EMPLOYED",
+      "DEMO_AGE",
+      "DEMO_EMPLOYED_AGE_RATIO",
+      "DEMO_YEARS_SINCE_REGISTRATION",
+      "DEMO_YEARS_SINCE_ID_CHANGE",
+      "DEMO_YEARS_SINCE_PHONE_CHANGE",
+      "DEMO_EDUCATION_LEVEL",
+      "DEMO_CHILDREN",
+      "DEMO_LIVES_WITH_PARENTS_OR_RENTS",
+      "DEMO_OWNS_CAR",
+      "DEMO_OWNS_HOME",
+      "DEMO_ADDRESS_MISMATCH",
+      "DEMO_INCOME_PER_PERSON"
+    ],
+    "PRODPARAM": [
+      "PRODPARAM_AMT_CREDIT",
+      "PRODPARAM_AMT_ANNUITY",
+      "PRODPARAM_AMT_GOODS_PRICE",
+      "PRODPARAM_WEEKDAY_APPR_PROCESS_START",
+      "PRODPARAM_HOUR_APPR_PROCESS_START",
+      "PRODPARAM_FLAG_DOCUMENT_3",
+      "PRODPARAM_FLAG_DOCUMENT_5",
+      "PRODPARAM_FLAG_DOCUMENT_6",
+      "PRODPARAM_FLAG_DOCUMENT_8",
+      "PRODPARAM_CREDIT_INCOME",
+      "PRODPARAM_ANNUITY_INCOME",
+      "PRODPARAM_CREDIT_GOODS",
+      "PRODPARAM_CREDIT_TERM",
+      "PRODPARAM_IS_REVOLVING",
+      "PRODPARAM_EXTRA_CREDIT",
+      "PRODPARAM_GOODS_TERM",
+      "PRODPARAM_GOODS_INCOME",
+      "PRODPARAM_CREDIT_TERM_CASH"
+    ],
+    "EXT": [
+      "EXT_SOURCE_1",
+      "EXT_SOURCE_2",
+      "EXT_SOURCE_3",
+      "EXT_MEAN",
+      "EXT_MIN",
+      "EXT_MAX",
+      "EXT_MISSING",
+      "EXT_LOW_COUNT",
+      "EXT_COMBINE_EXT_SCORE"
+    ],
+    "BUREAU": [
+      "BUREAU_AMT_REQ_CREDIT_BUREAU_HOUR",
+      "BUREAU_AMT_REQ_CREDIT_BUREAU_DAY",
+      "BUREAU_AMT_REQ_CREDIT_BUREAU_WEEK",
+      "BUREAU_AMT_REQ_CREDIT_BUREAU_MON",
+      "BUREAU_AMT_REQ_CREDIT_BUREAU_QRT",
+      "BUREAU_AMT_REQ_CREDIT_BUREAU_YEAR",
+      "BUREAU_COUNT",
+      "BUREAU_ACTIVE",
+      "BUREAU_ACTIVE_SHARE",
+      "BUREAU_DEBT",
+      "BUREAU_YEARS_SINCE_LAST",
+      "BUREAU_COUNT_1Y",
+      "BUREAU_COUNT_2Y",
+      "BUREAU_AMOUNT_1Y",
+      "BUREAU_AMOUNT_2Y",
+      "BUREAU_DEBT_RATIO",
+      "BUREAU_MAX_DPD_L3M",
+      "BUREAU_OVERDUE_L3M",
+      "BUREAU_MAX_DPD_L6M",
+      "BUREAU_OVERDUE_L6M",
+      "BUREAU_MAX_DPD_L12M",
+      "BUREAU_OVERDUE_L12M",
+      "BUREAU_MAX_DPD_L2Y",
+      "BUREAU_MAX_DPD_L5Y",
+      "BUREAU_DPD_NOW",
+      "BUREAU_CONSUMER_ACTIVE",
+      "BUREAU_CONSUMER_DEBT",
+      "BUREAU_CONSUMER_UTIL",
+      "BUREAU_CARD_ACTIVE",
+      "BUREAU_CARD_DEBT",
+      "BUREAU_CARD_UTIL",
+      "BUREAU_BOTH_ACTIVE",
+      "BUREAU_BOTH_DEBT",
+      "BUREAU_BOTH_UTIL",
+      "BUREAU_NO_BUREAU",
+      "BUREAU_TOTAL_DEBT_INCOME",
+      "BUREAU_NEW_LOAN_SHARE"
+    ],
+    "BEHAV": [
+      "BEHAV_INST_COUNT",
+      "BEHAV_INST_LATE_SHARE",
+      "BEHAV_INST_LATE30_SHARE",
+      "BEHAV_INST_DPD_MEAN",
+      "BEHAV_INST_MAX_DPD",
+      "BEHAV_INST_DAYS_EARLY_MEAN",
+      "BEHAV_INST_UNDERPAID_SHARE",
+      "BEHAV_INST_UNPAID_RATIO",
+      "BEHAV_INST_LATE_SHARE_L3M",
+      "BEHAV_INST_MAX_DPD_L3M",
+      "BEHAV_INST_LATE_SHARE_L6M",
+      "BEHAV_INST_MAX_DPD_L6M",
+      "BEHAV_INST_LATE_SHARE_L12M",
+      "BEHAV_INST_MAX_DPD_L12M",
+      "BEHAV_INST_LATE_SHARE_L2Y",
+      "BEHAV_INST_MAX_DPD_L2Y",
+      "BEHAV_INST_YEARS_SINCE_LATE",
+      "BEHAV_INST_LATE_TREND",
+      "BEHAV_NO_INSTALLMENTS"
+    ]
+  },
+  "encoding": {
+    "DEMO_CODE_GENDER": {
+      "type": "categorical",
+      "bins": [
+        "F",
+        "M"
+      ],
+      "woe": {
+        "M": -0.2511973720024547,
+        "F": 0.15501204086603088,
+        "Missing": -1.3337778487745757
+      }
+    },
+    "DEMO_AMT_INCOME_TOTAL": {
+      "type": "numeric",
+      "bins": [
+        81000.0,
+        99000.0,
+        112500.0,
+        135000.0,
+        148500.0,
+        162000.0,
+        180000.0,
+        225000.0,
+        270000.0
+      ],
+      "woe": {
+        "1. <= 8.1e+04": -0.03515534389275348,
+        "2. 8.1e+04 to 9.9e+04": -0.032842887206699534,
+        "3. 9.9e+04 to 1.125e+05": -0.07337254806581746,
+        "4. 1.125e+05 to 1.35e+05": -0.05816010450780357,
+        "5. 1.35e+05 to 1.485e+05": -0.14100872288053895,
+        "6. 1.485e+05 to 1.62e+05": -0.0688254963553752,
+        "7. 1.62e+05 to 1.8e+05": -0.05302708169372466,
+        "8. 1.8e+05 to 2.25e+05": 0.037946626723363235,
+        "9. 2.25e+05 to 2.7e+05": 0.18658906648241277,
+        "10. > 2.7e+05": 0.3129440310666519
+      }
+    },
+    "DEMO_NAME_TYPE_SUITE": {
+      "type": "categorical",
+      "bins": [
+        "Unaccompanied",
+        "Family",
+        "Spouse, partner",
+        "Children"
+      ],
+      "woe": {
+        "Other (rare groups)": -0.17132974111183222,
+        "Unaccompanied": -0.014930576600700702,
+        "Spouse, partner": 0.02390279356591373,
+        "Family": 0.08604026178684014,
+        "Children": 0.09969829371295065,
+        "Missing": 0.3498038579109552
+      }
+    },
+    "DEMO_NAME_INCOME_TYPE": {
+      "type": "categorical",
+      "bins": [
+        "Working",
+        "Commercial associate",
+        "Pensioner",
+        "State servant"
+      ],
+      "woe": {
+        "Working": -0.18321884070707556,
+        "Other (rare groups)": -0.14994651993104652,
+        "Commercial associate": 0.06691113035604947,
+        "State servant": 0.3688372779675937,
+        "Pensioner": 0.4296405686475733
+      }
+    },
+    "DEMO_NAME_FAMILY_STATUS": {
+      "type": "categorical",
+      "bins": [
+        "Married",
+        "Single / not married",
+        "Civil marriage",
+        "Separated",
+        "Widow"
+      ],
+      "woe": {
+        "Single / not married": -0.24464258303695702,
+        "Civil marriage": -0.23169057012135658,
+        "Separated": 0.014893481106153773,
+        "Married": 0.07867377122360164,
+        "Widow": 0.3337043595252472,
+        "Other (rare groups)": -0.822860378932599
+      }
+    },
+    "DEMO_NAME_HOUSING_TYPE": {
+      "type": "categorical",
+      "bins": [
+        "House / apartment",
+        "With parents",
+        "Municipal apartment",
+        "Rented apartment"
+      ],
+      "woe": {
+        "Rented apartment": -0.4564763999371811,
+        "With parents": -0.4179024159296984,
+        "Municipal apartment": -0.06599570839387069,
+        "House / apartment": 0.03865828258298851,
+        "Other (rare groups)": 0.12358567808183296
+      }
+    },
+    "DEMO_REGION_POPULATION_RELATIVE": {
+      "type": "numeric",
+      "bins": [
+        0.006628999952226877,
+        0.008624999783933163,
+        0.010556000284850597,
+        0.01661200076341629,
+        0.018850000575184822,
+        0.020712999626994133,
+        0.025164000689983368,
+        0.030755000188946724,
+        0.03579200059175491
+      ],
+      "woe": {
+        "1. <= 0.006629": -0.07747294467176775,
+        "2. 0.006629 to 0.008625": -0.17399905043859407,
+        "3. 0.008625 to 0.01056": 0.03781887433033987,
+        "4. 0.01056 to 0.01661": -0.0002023910213961265,
+        "5. 0.01661 to 0.01885": -0.14492210169575395,
+        "6. 0.01885 to 0.02071": -0.1890821429561759,
+        "7. 0.02071 to 0.02516": 0.006157143004396086,
+        "8. 0.02516 to 0.03076": 0.07978728038420789,
+        "9. 0.03076 to 0.03579": 0.16304758172703257,
+        "10. > 0.03579": 0.5935006145213839
+      }
+    },
+    "DEMO_OWN_CAR_AGE": {
+      "type": "numeric",
+      "bins": [
+        2.0,
+        4.0,
+        6.0,
+        7.0,
+        9.0,
+        12.0,
+        14.0,
+        17.0,
+        22.0
+      ],
+      "woe": {
+        "1. <= 2": 0.2581023256181885,
+        "2. 2 to 4": 0.4689569425537443,
+        "3. 4 to 6": 0.4732481661493894,
+        "4. 6 to 7": 0.3458687804341196,
+        "5. 7 to 9": 0.16168699468418415,
+        "6. 9 to 12": 0.10184974465791984,
+        "7. 12 to 14": -0.10418815784889947,
+        "8. 14 to 17": -0.12946660293768386,
+        "9. 17 to 22": -0.14695931264387305,
+        "10. > 22": -0.12840319991482213,
+        "Missing": -0.05591988001485684
+      }
+    },
+    "DEMO_FLAG_EMP_PHONE": {
+      "type": "numeric",
+      "bins": [
+        0.0
+      ],
+      "woe": {
+        "1. <= 0": 0.42828950972100244,
+        "2. > 0": -0.07599743092717821
+      }
+    },
+    "DEMO_FLAG_WORK_PHONE": {
+      "type": "numeric",
+      "bins": [
+        0.0
+      ],
+      "woe": {
+        "1. <= 0": 0.05598339630228542,
+        "2. > 0": -0.20233844546899057
+      }
+    },
+    "DEMO_FLAG_PHONE": {
+      "type": "numeric",
+      "bins": [
+        0.0
+      ],
+      "woe": {
+        "1. <= 0": -0.05175259168640253,
+        "2. > 0": 0.14422623308896967
+      }
+    },
+    "DEMO_FLAG_EMAIL": {
+      "type": "numeric",
+      "bins": [
+        0.0
+      ],
+      "woe": {
+        "1. <= 0": -0.0013892598592862644,
+        "2. > 0": 0.023181814819652626
+      }
+    },
+    "DEMO_OCCUPATION_TYPE": {
+      "type": "categorical",
+      "bins": [
+        "Laborers",
+        "No current job",
+        "Not stated",
+        "Sales staff",
+        "Core staff",
+        "Managers",
+        "Drivers",
+        "High skill tech staff",
+        "Accountants",
+        "Medicine staff",
+        "Security staff",
+        "Cooking staff",
+        "Cleaning staff"
+      ],
+      "woe": {
+        "Drivers": -0.3684167668646569,
+        "Laborers": -0.30613287644456955,
+        "Security staff": -0.2847044059617179,
+        "Other (rare groups)": -0.2710560798150366,
+        "Cooking staff": -0.23259954004759123,
+        "Cleaning staff": -0.19839493808780692,
+        "Sales staff": -0.1857327267385465,
+        "Not stated": 0.01841067984181203,
+        "Medicine staff": 0.17507920951029543,
+        "Core staff": 0.25243698849763907,
+        "Managers": 0.2896497302421685,
+        "High skill tech staff": 0.2972239955626554,
+        "No current job": 0.4288954345303952,
+        "Accountants": 0.5726722827796927
+      }
+    },
+    "DEMO_CNT_FAM_MEMBERS": {
+      "type": "numeric",
+      "bins": [
+        1.0,
+        2.0,
+        3.0
+      ],
+      "woe": {
+        "1. <= 1": -0.06113476303792307,
+        "2. 1 to 2": 0.07436582543051803,
+        "3. 2 to 3": -0.08565685917451511,
+        "4. > 3": -0.08352362583491768,
+        "Missing": -0.8228909931734725
+      }
+    },
+    "DEMO_REGION_RATING_CLIENT": {
+      "type": "numeric",
+      "bins": [
+        1.0,
+        2.0
+      ],
+      "woe": {
+        "1. <= 1": 0.5281595987192412,
+        "2. 1 to 2": 0.026358098972149375,
+        "3. > 2": -0.3497028177658408
+      }
+    },
+    "DEMO_REGION_RATING_CLIENT_W_CITY": {
+      "type": "numeric",
+      "bins": [
+        1.0,
+        2.0
+      ],
+      "woe": {
+        "1. <= 1": 0.5295863239137064,
+        "2. 1 to 2": 0.023287214663982866,
+        "3. > 2": -0.3839197119966417
+      }
+    },
+    "DEMO_REG_REGION_NOT_LIVE_REGION": {
+      "type": "numeric",
+      "bins": [
+        0.0
+      ],
+      "woe": {
+        "1. <= 0": 0.0017768856213465716,
+        "2. > 0": -0.11122209552904068
+      }
+    },
+    "DEMO_REG_REGION_NOT_WORK_REGION": {
+      "type": "numeric",
+      "bins": [
+        0.0
+      ],
+      "woe": {
+        "1. <= 0": 0.006046915352120821,
+        "2. > 0": -0.10666407245259647
+      }
+    },
+    "DEMO_LIVE_REGION_NOT_WORK_REGION": {
+      "type": "numeric",
+      "bins": [
+        0.0
+      ],
+      "woe": {
+        "1. <= 0": 0.002189158629161281,
+        "2. > 0": -0.04975709343818146
+      }
+    },
+    "DEMO_REG_CITY_NOT_LIVE_CITY": {
+      "type": "numeric",
+      "bins": [
+        0.0
+      ],
+      "woe": {
+        "1. <= 0": 0.048592545227434406,
+        "2. > 0": -0.46444085539839136
+      }
+    },
+    "DEMO_REG_CITY_NOT_WORK_CITY": {
+      "type": "numeric",
+      "bins": [
+        0.0
+      ],
+      "woe": {
+        "1. <= 0": 0.10687375700173782,
+        "2. > 0": -0.300155560281549
+      }
+    },
+    "DEMO_LIVE_CITY_NOT_WORK_CITY": {
+      "type": "numeric",
+      "bins": [
+        0.0
+      ],
+      "woe": {
+        "1. <= 0": 0.05760843196432811,
+        "2. > 0": -0.231786798614942
+      }
+    },
+    "DEMO_ORGANIZATION_TYPE": {
+      "type": "categorical",
+      "bins": [
+        "Business Entity Type 3",
+        "No current job",
+        "Self-employed",
+        "Other",
+        "Medicine",
+        "Business Entity Type 2",
+        "Government",
+        "School",
+        "Trade: type 7",
+        "Kindergarten",
+        "Construction",
+        "Business Entity Type 1",
+        "Transport: type 4",
+        "Trade: type 3",
+        "Industry: type 9",
+        "Security",
+        "Industry: type 3"
+      ],
+      "woe": {
+        "Construction": -0.3924484194545109,
+        "Industry: type 3": -0.3504613615362442,
+        "Security": -0.2706350772132615,
+        "Trade: type 3": -0.25194823673255334,
+        "Self-employed": -0.24892011213487766,
+        "Trade: type 7": -0.203014905224119,
+        "Business Entity Type 3": -0.15087137347335675,
+        "Transport: type 4": -0.12480312900330474,
+        "Business Entity Type 2": -0.0825906034296568,
+        "Business Entity Type 1": -0.023361647518692425,
+        "Other (rare groups)": 0.056145011903527456,
+        "Other": 0.06865945226018326,
+        "Kindergarten": 0.14311944581377395,
+        "Government": 0.17374317363470163,
+        "Medicine": 0.223975045702324,
+        "Industry: type 9": 0.23677148812451115,
+        "School": 0.3221980818019988,
+        "No current job": 0.42904976285543933
+      }
+    },
+    "DEMO_APARTMENTS_AVG": {
+      "type": "numeric",
+      "bins": [
+        0.016499999910593033,
+        0.041200000792741776,
+        0.061900001019239426,
+        0.07419999688863754,
+        0.08760000020265579,
+        0.10360000282526016,
+        0.12839999794960022,
+        0.164900004863739,
+        0.23937999904155907
+      ],
+      "woe": {
+        "1. <= 0.0165": -0.19207157509147021,
+        "2. 0.0165 to 0.0412": -0.04166641149577321,
+        "3. 0.0412 to 0.0619": 0.15058822171328176,
+        "4. 0.0619 to 0.0742": 0.1625338080035166,
+        "5. 0.0742 to 0.0876": 0.23613621795881504,
+        "6. 0.0876 to 0.1036": 0.1690521154815361,
+        "7. 0.1036 to 0.1284": 0.2315782863247706,
+        "8. 0.1284 to 0.1649": 0.2338891334172884,
+        "9. 0.1649 to 0.2394": 0.29108574818102567,
+        "10. > 0.2394": 0.36717626065881204,
+        "Missing": -0.12922457049576286
+      }
+    },
+    "DEMO_BASEMENTAREA_AVG": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        0.03400000184774399,
+        0.05169999971985817,
+        0.06360000371932983,
+        0.07609999924898148,
+        0.08579999953508377,
+        0.10239999741315842,
+        0.12409999966621399,
+        0.16830000281333923
+      ],
+      "woe": {
+        "1. <= 0": 0.021674550595859318,
+        "2. 0 to 0.034": 0.04145901953288119,
+        "3. 0.034 to 0.0517": 0.14009676908153948,
+        "4. 0.0517 to 0.0636": 0.12107013720075144,
+        "5. 0.0636 to 0.0761": 0.13252049293653143,
+        "6. 0.0761 to 0.0858": 0.11751011370385313,
+        "7. 0.0858 to 0.1024": 0.22955936207611102,
+        "8. 0.1024 to 0.1241": 0.17793852141858843,
+        "9. 0.1241 to 0.1683": 0.29425795900187685,
+        "10. > 0.1683": 0.3466255631416304,
+        "Missing": -0.10097222865187293
+      }
+    },
+    "DEMO_YEARS_BEGINEXPLUATATION_AVG": {
+      "type": "numeric",
+      "bins": [
+        0.9721999764442444,
+        0.9751999974250793,
+        0.9775999784469604,
+        0.9800999760627747,
+        0.9815999865531921,
+        0.9840999841690063,
+        0.9861000180244446,
+        0.9876000285148621,
+        0.991100013256073
+      ],
+      "woe": {
+        "1. <= 0.9722": -0.01483076260329382,
+        "2. 0.9722 to 0.9752": 0.009137983848985403,
+        "3. 0.9752 to 0.9776": 0.13031049498708708,
+        "4. 0.9776 to 0.9801": 0.10563947235096077,
+        "5. 0.9801 to 0.9816": 0.13250563534550952,
+        "6. 0.9816 to 0.9841": 0.13067152816479966,
+        "7. 0.9841 to 0.9861": 0.22599611352503934,
+        "8. 0.9861 to 0.9876": 0.15698820992226267,
+        "9. 0.9876 to 0.9911": 0.22682133902889468,
+        "10. > 0.9911": 0.4692290405969891,
+        "Missing": -0.13829249151066889
+      }
+    },
+    "DEMO_YEARS_BUILD_AVG": {
+      "type": "numeric",
+      "bins": [
+        0.6327999830245972,
+        0.6736000180244446,
+        0.7008000016212463,
+        0.7279999852180481,
+        0.7552000284194946,
+        0.7824000120162964,
+        0.8095999956130981,
+        0.8367999792098999,
+        0.8776000142097473
+      ],
+      "woe": {
+        "1. <= 0.6328": -0.020127928904212843,
+        "2. 0.6328 to 0.6736": 0.07865310155275068,
+        "3. 0.6736 to 0.7008": 0.19728279308986665,
+        "4. 0.7008 to 0.728": 0.1471719380389107,
+        "5. 0.728 to 0.7552": 0.1648269741273879,
+        "6. 0.7552 to 0.7824": 0.09845799374429805,
+        "7. 0.7824 to 0.8096": 0.2391155294252354,
+        "8. 0.8096 to 0.8368": 0.1667479832394554,
+        "9. 0.8368 to 0.8776": 0.21350208034736254,
+        "10. > 0.8776": 0.46969423538601296,
+        "Missing": -0.07551574689241837
+      }
+    },
+    "DEMO_COMMONAREA_AVG": {
+      "type": "numeric",
+      "bins": [
+        0.0007999999797903001,
+        0.00570000009611249,
+        0.009499999694526196,
+        0.014100000262260437,
+        0.020999999716877937,
+        0.030500000342726707,
+        0.04309999942779541,
+        0.06199999898672104,
+        0.10429999977350235
+      ],
+      "woe": {
+        "1. <= 0.0008": 0.16154117226828624,
+        "2. 0.0008 to 0.0057": -0.07691904029891271,
+        "3. 0.0057 to 0.0095": 0.12986754833897707,
+        "4. 0.0095 to 0.0141": 0.04261786841912136,
+        "5. 0.0141 to 0.021": 0.32053435010354403,
+        "6. 0.021 to 0.0305": 0.11224623996043764,
+        "7. 0.0305 to 0.0431": 0.2077746161026003,
+        "8. 0.0431 to 0.062": 0.10166871419905085,
+        "9. 0.062 to 0.1043": 0.2694170108767792,
+        "10. > 0.1043": 0.3537814943044464,
+        "Missing": -0.061417060109989395
+      }
+    },
+    "DEMO_ELEVATORS_AVG": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        0.07999999821186066,
+        0.1599999964237213,
+        0.23999999463558197
+      ],
+      "woe": {
+        "1. <= 0": 0.033642317469642365,
+        "2. 0 to 0.08": 0.269735425469014,
+        "3. 0.08 to 0.16": 0.3972482073027407,
+        "4. 0.16 to 0.24": 0.40674092336352796,
+        "5. > 0.24": 0.4532808555131924,
+        "Missing": -0.12376105076362517
+      }
+    },
+    "DEMO_ENTRANCES_AVG": {
+      "type": "numeric",
+      "bins": [
+        0.03449999913573265,
+        0.0689999982714653,
+        0.10339999943971634,
+        0.1378999948501587,
+        0.17239999771118164,
+        0.2069000005722046,
+        0.2759000062942505
+      ],
+      "woe": {
+        "1. <= 0.0345": 0.010513591228308264,
+        "2. 0.0345 to 0.069": 0.003008001710874774,
+        "3. 0.069 to 0.1034": 0.09618260218051544,
+        "4. 0.1034 to 0.1379": 0.20059186711149696,
+        "5. 0.1379 to 0.1724": 0.3387257884988808,
+        "6. 0.1724 to 0.2069": 0.22105308178793184,
+        "7. 0.2069 to 0.2759": 0.27133923363120155,
+        "8. > 0.2759": 0.2874122419217562,
+        "Missing": -0.13471847585728816
+      }
+    },
+    "DEMO_FLOORSMAX_AVG": {
+      "type": "numeric",
+      "bins": [
+        0.04170000180602074,
+        0.125,
+        0.16670000553131104,
+        0.33329999446868896,
+        0.375
+      ],
+      "woe": {
+        "1. <= 0.0417": -0.1936600639942769,
+        "2. 0.0417 to 0.125": -0.00013517246863088591,
+        "3. 0.125 to 0.1667": 0.11659713864981883,
+        "4. 0.1667 to 0.3333": 0.3228214180517498,
+        "5. 0.3333 to 0.375": 0.4107516279179689,
+        "6. > 0.375": 0.4853936266917806,
+        "Missing": -0.13620413268710474
+      }
+    },
+    "DEMO_FLOORSMIN_AVG": {
+      "type": "numeric",
+      "bins": [
+        0.04170000180602074,
+        0.16586000323295289,
+        0.20829999446868896,
+        0.3125,
+        0.375,
+        0.41670000553131104
+      ],
+      "woe": {
+        "1. <= 0.0417": 0.11508915246802222,
+        "2. 0.0417 to 0.1659": -0.09198746602080801,
+        "3. 0.1659 to 0.2083": 0.09172333883638192,
+        "4. 0.2083 to 0.3125": 0.444389869231593,
+        "5. 0.3125 to 0.375": 0.3249751599620011,
+        "6. 0.375 to 0.4167": 0.39689713693875106,
+        "7. > 0.4167": 0.4799857129621568,
+        "Missing": -0.06991827750593708
+      }
+    },
+    "DEMO_LANDAREA_AVG": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        0.013799999840557575,
+        0.023900000378489494,
+        0.0357000008225441,
+        0.04800000041723251,
+        0.060600001364946365,
+        0.07569999992847443,
+        0.09740000218153,
+        0.1396999955177307
+      ],
+      "woe": {
+        "1. <= 0": 0.1755757248542926,
+        "2. 0 to 0.0138": -0.045284034033697206,
+        "3. 0.0138 to 0.0239": 0.03708071351910101,
+        "4. 0.0239 to 0.0357": 0.07193086672042977,
+        "5. 0.0357 to 0.048": 0.08980947892054213,
+        "6. 0.048 to 0.0606": 0.17457995209316424,
+        "7. 0.0606 to 0.0757": 0.17122281404044798,
+        "8. 0.0757 to 0.0974": 0.2300624432630224,
+        "9. 0.0974 to 0.1397": 0.19563737655182872,
+        "10. > 0.1397": 0.29451015200710584,
+        "Missing": -0.08830478285531136
+      }
+    },
+    "DEMO_LIVINGAPARTMENTS_AVG": {
+      "type": "numeric",
+      "bins": [
+        0.02019999921321869,
+        0.041999999433755875,
+        0.05380000174045563,
+        0.06390000134706497,
+        0.07559999823570251,
+        0.08990000188350677,
+        0.10840000212192535,
+        0.1429000049829483,
+        0.20419999957084656
+      ],
+      "woe": {
+        "1. <= 0.0202": -0.09021913829608755,
+        "2. 0.0202 to 0.042": -0.030794676137198704,
+        "3. 0.042 to 0.0538": 0.1317699051540657,
+        "4. 0.0538 to 0.0639": 0.17735803336935757,
+        "5. 0.0639 to 0.0756": 0.19518913488966508,
+        "6. 0.0756 to 0.0899": 0.26886268155065846,
+        "7. 0.0899 to 0.1084": 0.21271668815508718,
+        "8. 0.1084 to 0.1429": 0.22556392915371767,
+        "9. 0.1429 to 0.2042": 0.3079166302756591,
+        "10. > 0.2042": 0.3021129788942978,
+        "Missing": -0.06752944206873948
+      }
+    },
+    "DEMO_LIVINGAREA_AVG": {
+      "type": "numeric",
+      "bins": [
+        0.014399999752640724,
+        0.03539999946951866,
+        0.051500000059604645,
+        0.06319999694824219,
+        0.07419999688863754,
+        0.08900000154972076,
+        0.11320000141859055,
+        0.15289999544620514,
+        0.23170000314712524
+      ],
+      "woe": {
+        "1. <= 0.0144": -0.18325539662473578,
+        "2. 0.0144 to 0.0354": -0.03997414647407824,
+        "3. 0.0354 to 0.0515": 0.06019204120636877,
+        "4. 0.0515 to 0.0632": 0.07700322820675656,
+        "5. 0.0632 to 0.0742": 0.210738665515446,
+        "6. 0.0742 to 0.089": 0.22172457627392664,
+        "7. 0.089 to 0.1132": 0.21534507179911924,
+        "8. 0.1132 to 0.1529": 0.2553582726434525,
+        "9. 0.1529 to 0.2317": 0.3627124947397559,
+        "10. > 0.2317": 0.4015289100873701,
+        "Missing": -0.12879217018405298
+      }
+    },
+    "DEMO_NONLIVINGAPARTMENTS_AVG": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        0.0019000000320374966,
+        0.0038999998942017555,
+        0.007699999958276749,
+        0.015399999916553497
+      ],
+      "woe": {
+        "1. <= 0": 0.1621403023995949,
+        "2. 0 to 0.0019": 0.4310574298982357,
+        "3. 0.0019 to 0.0039": 0.10881691028264427,
+        "4. 0.0039 to 0.0077": 0.08327432543354664,
+        "5. 0.0077 to 0.0154": 0.14432777358060758,
+        "6. > 0.0154": 0.2397140139009695,
+        "Missing": -0.06372015024685246
+      }
+    },
+    "DEMO_NONLIVINGAREA_AVG": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        0.0035000001080334187,
+        0.008700000122189522,
+        0.01940000057220459,
+        0.039500001817941666,
+        0.08070000261068344
+      ],
+      "woe": {
+        "1. <= 0": 0.11827073447640035,
+        "2. 0 to 0.0035": 0.21626970888321267,
+        "3. 0.0035 to 0.0087": 0.22003219789710207,
+        "4. 0.0087 to 0.0194": 0.09155050065672002,
+        "5. 0.0194 to 0.0395": 0.124452581104918,
+        "6. 0.0395 to 0.0807": 0.1994125835246546,
+        "7. > 0.0807": 0.34414209451263816,
+        "Missing": -0.11776019127097635
+      }
+    },
+    "DEMO_APARTMENTS_MODE": {
+      "type": "numeric",
+      "bins": [
+        0.01679999940097332,
+        0.03779999911785126,
+        0.06300000101327896,
+        0.07349999994039536,
+        0.08399999886751175,
+        0.10289999842643738,
+        0.125,
+        0.15860000252723694,
+        0.23000000417232513
+      ],
+      "woe": {
+        "1. <= 0.0168": -0.1723281919289625,
+        "2. 0.0168 to 0.0378": -0.011261991241363182,
+        "3. 0.0378 to 0.063": 0.15009741596241427,
+        "4. 0.063 to 0.0735": 0.11822052873630591,
+        "5. 0.0735 to 0.084": 0.23612546515502117,
+        "6. 0.084 to 0.1029": 0.2135330513150764,
+        "7. 0.1029 to 0.125": 0.2740768101020087,
+        "8. 0.125 to 0.1586": 0.2062683849102143,
+        "9. 0.1586 to 0.23": 0.22539207431324557,
+        "10. > 0.23": 0.3797648412938084,
+        "Missing": -0.12922457049576286
+      }
+    },
+    "DEMO_BASEMENTAREA_MODE": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        0.02969999983906746,
+        0.049300000071525574,
+        0.0625,
+        0.07450000196695328,
+        0.08540000021457672,
+        0.10260000079870224,
+        0.1234000027179718,
+        0.16920000314712524
+      ],
+      "woe": {
+        "1. <= 0": 0.023152850320907147,
+        "2. 0 to 0.0297": 0.09526352385808223,
+        "3. 0.0297 to 0.0493": 0.11616826172827,
+        "4. 0.0493 to 0.0625": 0.2293312473441027,
+        "5. 0.0625 to 0.0745": 0.11905008320880638,
+        "6. 0.0745 to 0.0854": 0.08838013209913168,
+        "7. 0.0854 to 0.1026": 0.208098373837274,
+        "8. 0.1026 to 0.1234": 0.20907425569361507,
+        "9. 0.1234 to 0.1692": 0.19020517745884447,
+        "10. > 0.1692": 0.3573830001895469,
+        "Missing": -0.10097222865187293
+      }
+    },
+    "DEMO_YEARS_BEGINEXPLUATATION_MODE": {
+      "type": "numeric",
+      "bins": [
+        0.9721999764442444,
+        0.9751999974250793,
+        0.9776999950408936,
+        0.9796000123023987,
+        0.9815999865531921,
+        0.9836000204086304,
+        0.9855999946594238,
+        0.9876000285148621,
+        0.9905999898910522
+      ],
+      "woe": {
+        "1. <= 0.9722": -0.02324167857470084,
+        "2. 0.9722 to 0.9752": 0.020759113583609178,
+        "3. 0.9752 to 0.9777": 0.13567975156086004,
+        "4. 0.9777 to 0.9796": 0.12793764896493576,
+        "5. 0.9796 to 0.9816": 0.13787055785333438,
+        "6. 0.9816 to 0.9836": 0.13505877913856065,
+        "7. 0.9836 to 0.9856": 0.17510261594585766,
+        "8. 0.9856 to 0.9876": 0.15933058408277528,
+        "9. 0.9876 to 0.9906": 0.25420117124839864,
+        "10. > 0.9906": 0.4538021163612693,
+        "Missing": -0.13829249151066889
+      }
+    },
+    "DEMO_YEARS_BUILD_MODE": {
+      "type": "numeric",
+      "bins": [
+        0.6471999883651733,
+        0.6797999739646912,
+        0.7124999761581421,
+        0.7386999726295471,
+        0.7648000121116638,
+        0.7908999919891357,
+        0.8170999884605408,
+        0.8367000222206116,
+        0.8823999762535095
+      ],
+      "woe": {
+        "1. <= 0.6472": -0.022079116002092884,
+        "2. 0.6472 to 0.6798": 0.09304470661735689,
+        "3. 0.6798 to 0.7125": 0.18044374815513242,
+        "4. 0.7125 to 0.7387": 0.14211044827677716,
+        "5. 0.7387 to 0.7648": 0.1737212730973725,
+        "6. 0.7648 to 0.7909": 0.110580983750688,
+        "7. 0.7909 to 0.8171": 0.20188550718062825,
+        "8. 0.8171 to 0.8367": 0.15245402385267476,
+        "9. 0.8367 to 0.8824": 0.23646564789589503,
+        "10. > 0.8824": 0.478857052276635,
+        "Missing": -0.07551574689241837
+      }
+    },
+    "DEMO_COMMONAREA_MODE": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        0.004600000102072954,
+        0.008700000122189522,
+        0.013000000268220901,
+        0.01899999938905239,
+        0.028599999845027924,
+        0.040660000592470026,
+        0.05900000035762787,
+        0.10000000149011612
+      ],
+      "woe": {
+        "1. <= 0": 0.20847768678336584,
+        "2. 0 to 0.0046": -0.09286165536344598,
+        "3. 0.0046 to 0.0087": 0.17247209198403804,
+        "4. 0.0087 to 0.013": 0.04586583850833965,
+        "5. 0.013 to 0.019": 0.23050763921141657,
+        "6. 0.019 to 0.0286": 0.14121739653609225,
+        "7. 0.0286 to 0.04066": 0.18429554588816424,
+        "8. 0.04066 to 0.059": 0.13338304760675823,
+        "9. 0.059 to 0.1": 0.23679120703630946,
+        "10. > 0.1": 0.3353888753435191,
+        "Missing": -0.061417060109989395
+      }
+    },
+    "DEMO_ELEVATORS_MODE": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        0.08060000091791153,
+        0.16110000014305115,
+        0.24169999361038208
+      ],
+      "woe": {
+        "1. <= 0": 0.04595670424721749,
+        "2. 0 to 0.0806": 0.29063650746295083,
+        "3. 0.0806 to 0.1611": 0.38220065826799354,
+        "4. 0.1611 to 0.2417": 0.4276365176607685,
+        "5. > 0.2417": 0.4368791427960655,
+        "Missing": -0.12376105076362517
+      }
+    },
+    "DEMO_ENTRANCES_MODE": {
+      "type": "numeric",
+      "bins": [
+        0.03449999913573265,
+        0.0689999982714653,
+        0.10339999943971634,
+        0.1378999948501587,
+        0.17239999771118164,
+        0.2069000005722046,
+        0.2759000062942505
+      ],
+      "woe": {
+        "1. <= 0.0345": 0.03831275492117687,
+        "2. 0.0345 to 0.069": 0.03484287507327826,
+        "3. 0.069 to 0.1034": 0.10455614317970183,
+        "4. 0.1034 to 0.1379": 0.2054473998207423,
+        "5. 0.1379 to 0.1724": 0.3578976023203779,
+        "6. 0.1724 to 0.2069": 0.2087132836705625,
+        "7. 0.2069 to 0.2759": 0.25566319688990025,
+        "8. > 0.2759": 0.27544624997046496,
+        "Missing": -0.13471847585728816
+      }
+    },
+    "DEMO_FLOORSMAX_MODE": {
+      "type": "numeric",
+      "bins": [
+        0.04170000180602074,
+        0.125,
+        0.16670000553131104,
+        0.33329999446868896,
+        0.375
+      ],
+      "woe": {
+        "1. <= 0.0417": -0.1777293187381608,
+        "2. 0.0417 to 0.125": -0.02014425783706718,
+        "3. 0.125 to 0.1667": 0.13172836433403615,
+        "4. 0.1667 to 0.3333": 0.327636890739527,
+        "5. 0.3333 to 0.375": 0.430943599219573,
+        "6. > 0.375": 0.4892254279082206,
+        "Missing": -0.13620413268710474
+      }
+    },
+    "DEMO_FLOORSMIN_MODE": {
+      "type": "numeric",
+      "bins": [
+        0.04170000180602074,
+        0.125,
+        0.20829999446868896,
+        0.29170000553131104,
+        0.375,
+        0.41670000553131104
+      ],
+      "woe": {
+        "1. <= 0.0417": 0.12386560268683067,
+        "2. 0.0417 to 0.125": -0.13188613556477255,
+        "3. 0.125 to 0.2083": 0.10710561306384901,
+        "4. 0.2083 to 0.2917": 0.6219240003232515,
+        "5. 0.2917 to 0.375": 0.3195142295262305,
+        "6. 0.375 to 0.4167": 0.38970855297193324,
+        "7. > 0.4167": 0.5018173121690664,
+        "Missing": -0.06991827750593708
+      }
+    },
+    "DEMO_LANDAREA_MODE": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        0.011800000444054604,
+        0.02160000056028366,
+        0.03310000151395798,
+        0.04569999873638153,
+        0.058800000697374344,
+        0.07419999688863754,
+        0.09640000015497208,
+        0.14010000228881836
+      ],
+      "woe": {
+        "1. <= 0": 0.187649941477953,
+        "2. 0 to 0.0118": 0.008028459163567108,
+        "3. 0.0118 to 0.0216": 0.01719927093418043,
+        "4. 0.0216 to 0.0331": 0.04837339013926003,
+        "5. 0.0331 to 0.0457": 0.07519510984638975,
+        "6. 0.0457 to 0.0588": 0.17827970729170348,
+        "7. 0.0588 to 0.0742": 0.17374894475243316,
+        "8. 0.0742 to 0.0964": 0.24011946988328128,
+        "9. 0.0964 to 0.1401": 0.15358558851947152,
+        "10. > 0.1401": 0.2946519356455115,
+        "Missing": -0.08830478285531136
+      }
+    },
+    "DEMO_LIVINGAPARTMENTS_MODE": {
+      "type": "numeric",
+      "bins": [
+        0.019300000742077827,
+        0.04410000145435333,
+        0.05510000139474869,
+        0.06610000133514404,
+        0.07620000094175339,
+        0.09179999679327011,
+        0.11110000312328339,
+        0.1468999981880188,
+        0.21490000188350677
+      ],
+      "woe": {
+        "1. <= 0.0193": -0.09595873409988968,
+        "2. 0.0193 to 0.0441": 0.0003302144374739879,
+        "3. 0.0441 to 0.0551": 0.145400908918377,
+        "4. 0.0551 to 0.0661": 0.18946374513563488,
+        "5. 0.0661 to 0.0762": 0.23387709035459547,
+        "6. 0.0762 to 0.0918": 0.15310938669614352,
+        "7. 0.0918 to 0.1111": 0.27947533393136376,
+        "8. 0.1111 to 0.1469": 0.2374686566720194,
+        "9. 0.1469 to 0.2149": 0.23487451985830016,
+        "10. > 0.2149": 0.32079328542420565,
+        "Missing": -0.06752944206873948
+      }
+    },
+    "DEMO_LIVINGAREA_MODE": {
+      "type": "numeric",
+      "bins": [
+        0.013399999588727951,
+        0.032999999821186066,
+        0.05139999836683273,
+        0.06239999830722809,
+        0.0729999989271164,
+        0.08889999985694885,
+        0.11029999703168869,
+        0.15039999783039093,
+        0.23280000686645508
+      ],
+      "woe": {
+        "1. <= 0.0134": -0.16805676400319705,
+        "2. 0.0134 to 0.033": -0.050614821921751874,
+        "3. 0.033 to 0.0514": 0.09255724002680453,
+        "4. 0.0514 to 0.0624": 0.08173163356787393,
+        "5. 0.0624 to 0.073": 0.20383704167442804,
+        "6. 0.073 to 0.0889": 0.23585877835946886,
+        "7. 0.0889 to 0.1103": 0.18180182363008493,
+        "8. 0.1103 to 0.1504": 0.2506670315862087,
+        "9. 0.1504 to 0.2328": 0.35489653313932,
+        "10. > 0.2328": 0.3857491450862824,
+        "Missing": -0.12879217018405298
+      }
+    },
+    "DEMO_NONLIVINGAPARTMENTS_MODE": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        0.0038999998942017555,
+        0.007799999788403511,
+        0.015599999576807022
+      ],
+      "woe": {
+        "1. <= 0": 0.17078940104430557,
+        "2. 0 to 0.0039": 0.12414523850201392,
+        "3. 0.0039 to 0.0078": 0.06142268621205835,
+        "4. 0.0078 to 0.0156": 0.11400522364309496,
+        "5. > 0.0156": 0.24729201407848136,
+        "Missing": -0.06375076337003802
+      }
+    },
+    "DEMO_NONLIVINGAREA_MODE": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        0.0010999999940395355,
+        0.005799999926239252,
+        0.015200000256299973,
+        0.03550000116229057,
+        0.07890000194311142
+      ],
+      "woe": {
+        "1. <= 0": 0.12501289966862383,
+        "2. 0 to 0.0011": 0.07576932497685432,
+        "3. 0.0011 to 0.0058": 0.21597982792628018,
+        "4. 0.0058 to 0.0152": 0.15588494286149812,
+        "5. 0.0152 to 0.0355": 0.12764471281129083,
+        "6. 0.0355 to 0.0789": 0.20456343551805536,
+        "7. > 0.0789": 0.31656291012682714,
+        "Missing": -0.11776019127097635
+      }
+    },
+    "DEMO_APARTMENTS_MEDI": {
+      "type": "numeric",
+      "bins": [
+        0.016699999570846558,
+        0.041600000113248825,
+        0.0625,
+        0.07490000128746033,
+        0.08640000224113464,
+        0.10409999638795853,
+        0.12700000405311584,
+        0.1665000021457672,
+        0.24050000309944153
+      ],
+      "woe": {
+        "1. <= 0.0167": -0.18952330052758967,
+        "2. 0.0167 to 0.0416": -0.032920176697766444,
+        "3. 0.0416 to 0.0625": 0.14054734360843807,
+        "4. 0.0625 to 0.0749": 0.1804321695246526,
+        "5. 0.0749 to 0.0864": 0.22091729111142203,
+        "6. 0.0864 to 0.1041": 0.19270435685521636,
+        "7. 0.1041 to 0.127": 0.23273884943735318,
+        "8. 0.127 to 0.1665": 0.23342304956059276,
+        "9. 0.1665 to 0.2405": 0.27847283059076805,
+        "10. > 0.2405": 0.3633256141272418,
+        "Missing": -0.12922457049576286
+      }
+    },
+    "DEMO_BASEMENTAREA_MEDI": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        0.03350000083446503,
+        0.05130000039935112,
+        0.06319999694824219,
+        0.07569999992847443,
+        0.08529999852180481,
+        0.10180000215768814,
+        0.12359999865293503,
+        0.16750000417232513
+      ],
+      "woe": {
+        "1. <= 0": 0.01882396592853808,
+        "2. 0 to 0.0335": 0.06439997692742583,
+        "3. 0.0335 to 0.0513": 0.13182194001586264,
+        "4. 0.0513 to 0.0632": 0.14811340830105854,
+        "5. 0.0632 to 0.0757": 0.10760440200488781,
+        "6. 0.0757 to 0.0853": 0.12636738103759027,
+        "7. 0.0853 to 0.1018": 0.2229933352754166,
+        "8. 0.1018 to 0.1236": 0.176739019221766,
+        "9. 0.1236 to 0.1675": 0.275347511719297,
+        "10. > 0.1675": 0.3528936548269525,
+        "Missing": -0.10097222865187293
+      }
+    },
+    "DEMO_YEARS_BEGINEXPLUATATION_MEDI": {
+      "type": "numeric",
+      "bins": [
+        0.9721999764442444,
+        0.9751999974250793,
+        0.9775999784469604,
+        0.9800999760627747,
+        0.9815999865531921,
+        0.9840999841690063,
+        0.9861000180244446,
+        0.9876000285148621,
+        0.991100013256073
+      ],
+      "woe": {
+        "1. <= 0.9722": -0.01745154805961277,
+        "2. 0.9722 to 0.9752": 0.005155961946587548,
+        "3. 0.9752 to 0.9776": 0.1399316538207087,
+        "4. 0.9776 to 0.9801": 0.1020310650947729,
+        "5. 0.9801 to 0.9816": 0.13917501807943725,
+        "6. 0.9816 to 0.9841": 0.13271059266402424,
+        "7. 0.9841 to 0.9861": 0.2233117865949579,
+        "8. 0.9861 to 0.9876": 0.14912744442435055,
+        "9. 0.9876 to 0.9911": 0.23554320685447283,
+        "10. > 0.9911": 0.46074593053469176,
+        "Missing": -0.13829249151066889
+      }
+    },
+    "DEMO_YEARS_BUILD_MEDI": {
+      "type": "numeric",
+      "bins": [
+        0.6377000212669373,
+        0.6779999732971191,
+        0.704800009727478,
+        0.7315999865531921,
+        0.7584999799728394,
+        0.7853000164031982,
+        0.8120999932289124,
+        0.8389999866485596,
+        0.8791999816894531
+      ],
+      "woe": {
+        "1. <= 0.6377": -0.01964999357569525,
+        "2. 0.6377 to 0.678": 0.07673127498151361,
+        "3. 0.678 to 0.7048": 0.20187479624574348,
+        "4. 0.7048 to 0.7316": 0.13773275049871855,
+        "5. 0.7316 to 0.7585": 0.1730997983367824,
+        "6. 0.7585 to 0.7853": 0.10530981336188217,
+        "7. 0.7853 to 0.8121": 0.22717327782894195,
+        "8. 0.8121 to 0.839": 0.16268434166826273,
+        "9. 0.839 to 0.8792": 0.224313352566625,
+        "10. > 0.8792": 0.4682062106860757,
+        "Missing": -0.07551574689241837
+      }
+    },
+    "DEMO_COMMONAREA_MEDI": {
+      "type": "numeric",
+      "bins": [
+        0.000699999975040555,
+        0.00559999980032444,
+        0.009499999694526196,
+        0.014000000432133675,
+        0.02070000022649765,
+        0.030500000342726707,
+        0.0430000014603138,
+        0.06199999898672104,
+        0.10409999638795853
+      ],
+      "woe": {
+        "1. <= 0.0007": 0.16868849823891094,
+        "2. 0.0007 to 0.0056": -0.07007469064591293,
+        "3. 0.0056 to 0.0095": 0.143199824899078,
+        "4. 0.0095 to 0.014": 0.03921674781454334,
+        "5. 0.014 to 0.0207": 0.2628114874290518,
+        "6. 0.0207 to 0.0305": 0.13645586397458895,
+        "7. 0.0305 to 0.043": 0.21692627389256747,
+        "8. 0.043 to 0.062": 0.08907507388626178,
+        "9. 0.062 to 0.1041": 0.2627694240816445,
+        "10. > 0.1041": 0.36736651831910194,
+        "Missing": -0.061417060109989395
+      }
+    },
+    "DEMO_ELEVATORS_MEDI": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        0.07999999821186066,
+        0.1599999964237213,
+        0.23999999463558197
+      ],
+      "woe": {
+        "1. <= 0": 0.0358095089584225,
+        "2. 0 to 0.08": 0.2998220260959796,
+        "3. 0.08 to 0.16": 0.3775404425921221,
+        "4. 0.16 to 0.24": 0.4156140736002451,
+        "5. > 0.24": 0.4489659978187629,
+        "Missing": -0.12376105076362517
+      }
+    },
+    "DEMO_ENTRANCES_MEDI": {
+      "type": "numeric",
+      "bins": [
+        0.03449999913573265,
+        0.0689999982714653,
+        0.10339999943971634,
+        0.1378999948501587,
+        0.17239999771118164,
+        0.2069000005722046,
+        0.2759000062942505
+      ],
+      "woe": {
+        "1. <= 0.0345": 0.020166070843669927,
+        "2. 0.0345 to 0.069": 0.006454726421573818,
+        "3. 0.069 to 0.1034": 0.10977865857363484,
+        "4. 0.1034 to 0.1379": 0.1973055822152015,
+        "5. 0.1379 to 0.1724": 0.3366888978643116,
+        "6. 0.1724 to 0.2069": 0.21964630264002638,
+        "7. 0.2069 to 0.2759": 0.26753632518245013,
+        "8. > 0.2759": 0.2878576202273962,
+        "Missing": -0.13471847585728816
+      }
+    },
+    "DEMO_FLOORSMAX_MEDI": {
+      "type": "numeric",
+      "bins": [
+        0.04170000180602074,
+        0.125,
+        0.16670000553131104,
+        0.33329999446868896,
+        0.375
+      ],
+      "woe": {
+        "1. <= 0.0417": -0.18978226086083283,
+        "2. 0.0417 to 0.125": -0.0005561872428814956,
+        "3. 0.125 to 0.1667": 0.11677748876060205,
+        "4. 0.1667 to 0.3333": 0.32317955163663814,
+        "5. 0.3333 to 0.375": 0.45493903540551744,
+        "6. > 0.375": 0.4847133574567724,
+        "Missing": -0.13620413268710474
+      }
+    },
+    "DEMO_FLOORSMIN_MEDI": {
+      "type": "numeric",
+      "bins": [
+        0.04170000180602074,
+        0.16670000553131104,
+        0.20829999446868896,
+        0.33329999446868896,
+        0.375,
+        0.41670000553131104
+      ],
+      "woe": {
+        "1. <= 0.0417": 0.12252441981183837,
+        "2. 0.0417 to 0.1667": -0.0899473075085201,
+        "3. 0.1667 to 0.2083": 0.10743209579240155,
+        "4. 0.2083 to 0.3333": 0.5459345094613699,
+        "5. 0.3333 to 0.375": 0.3098290225337919,
+        "6. 0.375 to 0.4167": 0.4157320261528792,
+        "7. > 0.4167": 0.5051943576500082,
+        "Missing": -0.06991827750593708
+      }
+    },
+    "DEMO_LANDAREA_MEDI": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        0.013799999840557575,
+        0.024000000208616257,
+        0.03590000048279762,
+        0.048500001430511475,
+        0.061400000005960464,
+        0.07680000364780426,
+        0.09880000352859497,
+        0.14180000126361847
+      ],
+      "woe": {
+        "1. <= 0": 0.1851775443475548,
+        "2. 0 to 0.0138": -0.046683516843849276,
+        "3. 0.0138 to 0.024": 0.04594279681496036,
+        "4. 0.024 to 0.0359": 0.062184926110573704,
+        "5. 0.0359 to 0.0485": 0.09419638448678434,
+        "6. 0.0485 to 0.0614": 0.1678673574510645,
+        "7. 0.0614 to 0.0768": 0.15933202227165175,
+        "8. 0.0768 to 0.0988": 0.2291616334766784,
+        "9. 0.0988 to 0.1418": 0.19306686460448186,
+        "10. > 0.1418": 0.2953605524552087,
+        "Missing": -0.08830478285531136
+      }
+    },
+    "DEMO_LIVINGAPARTMENTS_MEDI": {
+      "type": "numeric",
+      "bins": [
+        0.020500000566244125,
+        0.04280000180006027,
+        0.05469999834895134,
+        0.06499999761581421,
+        0.07609999924898148,
+        0.08980000019073486,
+        0.10949999839067459,
+        0.1437000036239624,
+        0.2069000005722046
+      ],
+      "woe": {
+        "1. <= 0.0205": -0.0946088345305212,
+        "2. 0.0205 to 0.0428": -0.02512951176974026,
+        "3. 0.0428 to 0.0547": 0.1418733134292177,
+        "4. 0.0547 to 0.065": 0.18650028728060122,
+        "5. 0.065 to 0.0761": 0.20043167555122693,
+        "6. 0.0761 to 0.0898": 0.19566818851344056,
+        "7. 0.0898 to 0.1095": 0.2716234484035723,
+        "8. 0.1095 to 0.1437": 0.20477345223475962,
+        "9. 0.1437 to 0.2069": 0.29870216434415364,
+        "10. > 0.2069": 0.30481996164629105,
+        "Missing": -0.06752944206873948
+      }
+    },
+    "DEMO_LIVINGAREA_MEDI": {
+      "type": "numeric",
+      "bins": [
+        0.014499999582767487,
+        0.0357000008225441,
+        0.05220000073313713,
+        0.06390000134706497,
+        0.07460000365972519,
+        0.09000000357627869,
+        0.11429999768733978,
+        0.15479999780654907,
+        0.23510000109672546
+      ],
+      "woe": {
+        "1. <= 0.0145": -0.1739261468870773,
+        "2. 0.0145 to 0.0357": -0.05049612755959479,
+        "3. 0.0357 to 0.0522": 0.06399451242377406,
+        "4. 0.0522 to 0.0639": 0.0841461855390088,
+        "5. 0.0639 to 0.0746": 0.19333787704141991,
+        "6. 0.0746 to 0.09": 0.23090413744495641,
+        "7. 0.09 to 0.1143": 0.21624670709822072,
+        "8. 0.1143 to 0.1548": 0.2601284969304048,
+        "9. 0.1548 to 0.2351": 0.35083514946263483,
+        "10. > 0.2351": 0.39934495908739504,
+        "Missing": -0.12879217018405298
+      }
+    },
+    "DEMO_NONLIVINGAPARTMENTS_MEDI": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        0.0019000000320374966,
+        0.0038999998942017555,
+        0.007799999788403511,
+        0.01549999974668026
+      ],
+      "woe": {
+        "1. <= 0": 0.16516002407556146,
+        "2. 0 to 0.0019": 0.4628936885352153,
+        "3. 0.0019 to 0.0039": 0.12798564317335143,
+        "4. 0.0039 to 0.0078": 0.041576489855590364,
+        "5. 0.0078 to 0.0155": 0.13750290189547548,
+        "6. > 0.0155": 0.24327585168195887,
+        "Missing": -0.06372015024685246
+      }
+    },
+    "DEMO_NONLIVINGAREA_MEDI": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        0.003100000089034438,
+        0.00800000037997961,
+        0.018400000408291817,
+        0.03909999877214432,
+        0.0812000036239624
+      ],
+      "woe": {
+        "1. <= 0": 0.1250181452560461,
+        "2. 0 to 0.0031": 0.17545383960086736,
+        "3. 0.0031 to 0.008": 0.2150458880145868,
+        "4. 0.008 to 0.0184": 0.08993186757898461,
+        "5. 0.0184 to 0.0391": 0.15917861547295462,
+        "6. 0.0391 to 0.0812": 0.1825498696243371,
+        "7. > 0.0812": 0.339135461260797,
+        "Missing": -0.11776019127097635
+      }
+    },
+    "DEMO_FONDKAPREMONT_MODE": {
+      "type": "categorical",
+      "bins": [
+        "reg oper account",
+        "reg oper spec account",
+        "not specified",
+        "org spec account"
+      ],
+      "woe": {
+        "not specified": 0.06189924306821125,
+        "reg oper account": 0.15352244042551555,
+        "reg oper spec account": 0.1837153910333593,
+        "org spec account": 0.25215065861803737,
+        "Missing": -0.06634569325508202
+      }
+    },
+    "DEMO_HOUSETYPE_MODE": {
+      "type": "categorical",
+      "bins": [
+        "block of flats"
+      ],
+      "woe": {
+        "Other (rare groups)": -0.1616999064877319,
+        "block of flats": 0.15380033800771337,
+        "Missing": -0.13085873200575945
+      }
+    },
+    "DEMO_TOTALAREA_MODE": {
+      "type": "numeric",
+      "bins": [
+        0.01209999993443489,
+        0.032099999487400055,
+        0.0478999987244606,
+        0.05700000002980232,
+        0.06870000064373016,
+        0.08269999921321869,
+        0.10769999772310257,
+        0.15700000524520874,
+        0.22599999606609344
+      ],
+      "woe": {
+        "1. <= 0.0121": -0.1745159697396793,
+        "2. 0.0121 to 0.0321": -0.05634159233354593,
+        "3. 0.0321 to 0.0479": 0.12052786569781478,
+        "4. 0.0479 to 0.057": 0.16810593564287546,
+        "5. 0.057 to 0.0687": 0.17464495905007674,
+        "6. 0.0687 to 0.0827": 0.1268389931119843,
+        "7. 0.0827 to 0.1077": 0.21100620681757434,
+        "8. 0.1077 to 0.157": 0.29719674518881073,
+        "9. 0.157 to 0.226": 0.3193529758709444,
+        "10. > 0.226": 0.4280937483492462,
+        "Missing": -0.14197708119921623
+      }
+    },
+    "DEMO_WALLSMATERIAL_MODE": {
+      "type": "categorical",
+      "bins": [
+        "Panel",
+        "Stone, brick",
+        "Block",
+        "Wooden",
+        "Mixed",
+        "Monolithic",
+        "Others"
+      ],
+      "woe": {
+        "Wooden": -0.24555321893431478,
+        "Others": 0.04212857055226824,
+        "Stone, brick": 0.07701626406887045,
+        "Mixed": 0.08034014926618813,
+        "Block": 0.10321550686821533,
+        "Panel": 0.2663454186179839,
+        "Monolithic": 0.46247309325682245,
+        "Missing": -0.1276578490709591
+      }
+    },
+    "DEMO_EMERGENCYSTATE_MODE": {
+      "type": "categorical",
+      "bins": [
+        "No",
+        "Yes"
+      ],
+      "woe": {
+        "Yes": -0.2206198491040873,
+        "No": 0.1542014283074731,
+        "Missing": -0.14567268040011125
+      }
+    },
+    "DEMO_OBS_30_CNT_SOCIAL_CIRCLE": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0
+      ],
+      "woe": {
+        "1. <= 0": 0.03373512721373233,
+        "2. 0 to 1": -0.023168015668960016,
+        "3. 1 to 2": -0.03924734273732583,
+        "4. 2 to 3": 0.013003433717245107,
+        "5. 3 to 4": -0.1343640315778688,
+        "6. > 4": -0.060645695803182055,
+        "Missing": 0.6423455253337352
+      }
+    },
+    "DEMO_DEF_30_CNT_SOCIAL_CIRCLE": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        1.0
+      ],
+      "woe": {
+        "1. <= 0": 0.041562756306011465,
+        "2. 0 to 1": -0.2550477538589452,
+        "3. > 1": -0.42918664136533496,
+        "Missing": 0.6422536826110393
+      }
+    },
+    "DEMO_OBS_60_CNT_SOCIAL_CIRCLE": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0
+      ],
+      "woe": {
+        "1. <= 0": 0.03190311409410478,
+        "2. 0 to 1": -0.020560288969904004,
+        "3. 1 to 2": -0.0332707130118972,
+        "4. 2 to 3": 0.0059353180429495295,
+        "5. 3 to 4": -0.12831365964212643,
+        "6. > 4": -0.06247802316947607,
+        "Missing": 0.6423455253337352
+      }
+    },
+    "DEMO_DEF_60_CNT_SOCIAL_CIRCLE": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        1.0
+      ],
+      "woe": {
+        "1. <= 0": 0.0347054338078148,
+        "2. 0 to 1": -0.30743658637145665,
+        "3. > 1": -0.512110081386558,
+        "Missing": 0.6422536826110393
+      }
+    },
+    "DEMO_DAYS_EMPLOYED_ANOM": {
+      "type": "numeric",
+      "bins": [
+        0.0
+      ],
+      "woe": {
+        "1. <= 0": -0.0760086625813897,
+        "2. > 0": 0.42856001545263034
+      }
+    },
+    "DEMO_YEARS_EMPLOYED": {
+      "type": "numeric",
+      "bins": [
+        0.9178082191780822,
+        1.6958904109589041,
+        2.5232876712328767,
+        3.4356164383561643,
+        4.52054794520548,
+        5.928767123287671,
+        7.657534246575342,
+        10.087671232876712,
+        14.64931506849315
+      ],
+      "woe": {
+        "1. <= 0.9178": -0.3392315828419708,
+        "2. 0.9178 to 1.696": -0.3938725752077707,
+        "3. 1.696 to 2.523": -0.3456404896948296,
+        "4. 2.523 to 3.436": -0.26048579785655773,
+        "5. 3.436 to 4.521": -0.16603454378488003,
+        "6. 4.521 to 5.929": -0.051480675692819104,
+        "7. 5.929 to 7.658": 0.03665697479752999,
+        "8. 7.658 to 10.09": 0.16709113123329855,
+        "9. 10.09 to 14.65": 0.3605252637397073,
+        "10. > 14.65": 0.6375168203721258,
+        "Missing": 0.4288355335635674
+      }
+    },
+    "DEMO_AGE": {
+      "type": "numeric",
+      "bins": [
+        28.14246575342466,
+        32.0027397260274,
+        35.986301369863014,
+        39.465753424657535,
+        43.134246575342466,
+        47.18356164383562,
+        51.73424657534247,
+        56.07397260273972,
+        60.75342465753425
+      ],
+      "woe": {
+        "1. <= 28.14": -0.41949598513858005,
+        "2. 28.14 to 32": -0.3272020504800216,
+        "3. 32 to 35.99": -0.2105731613091133,
+        "4. 35.99 to 39.47": -0.1036403203224549,
+        "5. 39.47 to 43.13": 0.017599909312043766,
+        "6. 43.13 to 47.18": 0.027545385183336393,
+        "7. 47.18 to 51.73": 0.13306539746513288,
+        "8. 51.73 to 56.07": 0.2819613308387309,
+        "9. 56.07 to 60.75": 0.42258793421610613,
+        "10. > 60.75": 0.5505150402944027
+      }
+    },
+    "DEMO_EMPLOYED_AGE_RATIO": {
+      "type": "numeric",
+      "bins": [
+        0.02444530228937779,
+        0.04533080999443051,
+        0.06763109974175688,
+        0.09147348665700755,
+        0.11896198442265815,
+        0.15244076836906076,
+        0.19364001730927985,
+        0.2502536032332494,
+        0.3457857511415895
+      ],
+      "woe": {
+        "1. <= 0.02445": -0.28632645640976184,
+        "2. 0.02445 to 0.04533": -0.33342445622646044,
+        "3. 0.04533 to 0.06763": -0.2983204060228913,
+        "4. 0.06763 to 0.09147": -0.24987570924947763,
+        "5. 0.09147 to 0.119": -0.17831381241713556,
+        "6. 0.119 to 0.1524": -0.0816558875596387,
+        "7. 0.1524 to 0.1936": -0.005223313694632528,
+        "8. 0.1936 to 0.2503": 0.16394738353323338,
+        "9. 0.2503 to 0.3458": 0.26322261930323926,
+        "10. > 0.3458": 0.5368986881065185,
+        "Missing": 0.4288355335635674
+      }
+    },
+    "DEMO_YEARS_SINCE_REGISTRATION": {
+      "type": "numeric",
+      "bins": [
+        1.898630142211914,
+        4.106849193572998,
+        6.961643695831299,
+        9.690410614013672,
+        12.328766822814941,
+        14.958904266357422,
+        18.575342178344727,
+        22.572603225708008,
+        27.2219181060791
+      ],
+      "woe": {
+        "1. <= 1.899": -0.208790080451098,
+        "2. 1.899 to 4.107": -0.09432337512846668,
+        "3. 4.107 to 6.962": -0.06203578707867113,
+        "4. 6.962 to 9.69": -0.1329565055355185,
+        "5. 9.69 to 12.33": -0.06332146844167412,
+        "6. 12.33 to 14.96": -0.09185956113187929,
+        "7. 14.96 to 18.58": 0.04316723054970882,
+        "8. 18.58 to 22.57": 0.1263158711971701,
+        "9. 22.57 to 27.22": 0.21589015999605957,
+        "10. > 27.22": 0.38989834525469147
+      }
+    },
+    "DEMO_YEARS_SINCE_ID_CHANGE": {
+      "type": "numeric",
+      "bins": [
+        2.0136986301369864,
+        3.786301369863014,
+        5.610958904109589,
+        7.279452054794521,
+        8.92054794520548,
+        10.621917808219179,
+        11.427397260273972,
+        12.139726027397261,
+        12.934246575342465
+      ],
+      "woe": {
+        "1. <= 2.014": -0.2392188710415022,
+        "2. 2.014 to 3.786": -0.20475202345939014,
+        "3. 3.786 to 5.611": -0.15672094569396688,
+        "4. 5.611 to 7.279": -0.11302666672907838,
+        "5. 7.279 to 8.921": -0.04761880448813185,
+        "6. 8.921 to 10.62": 0.043813529044590876,
+        "7. 10.62 to 11.43": 0.05628372735945189,
+        "8. 11.43 to 12.14": 0.20089439475539156,
+        "9. 12.14 to 12.93": 0.2989612955960187,
+        "10. > 12.93": 0.3151471127054235
+      }
+    },
+    "DEMO_YEARS_SINCE_PHONE_CHANGE": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        0.4383561611175537,
+        0.9945205450057983,
+        1.4958903789520264,
+        2.073972702026367,
+        2.898630142211914,
+        3.9068493843078613,
+        4.709589004516602,
+        5.915068626403809
+      ],
+      "woe": {
+        "1. <= 0": -0.1910920399424157,
+        "2. 0 to 0.4384": -0.1324933117589072,
+        "3. 0.4384 to 0.9945": -0.22313448507521358,
+        "4. 0.9945 to 1.496": -0.15234935379024983,
+        "5. 1.496 to 2.074": -0.16138909405074892,
+        "6. 2.074 to 2.899": -0.020792974605679516,
+        "7. 2.899 to 3.907": 0.13414608934639555,
+        "8. 3.907 to 4.71": 0.2594956341620038,
+        "9. 4.71 to 5.915": 0.25475562017039255,
+        "10. > 5.915": 0.45316842797080226,
+        "Missing": -1.333532948258029
+      }
+    },
+    "DEMO_EDUCATION_LEVEL": {
+      "type": "numeric",
+      "bins": [
+        1.0,
+        2.0,
+        3.0
+      ],
+      "woe": {
+        "1. <= 1": -0.3501881103618997,
+        "2. 1 to 2": -0.10603125790428822,
+        "3. 2 to 3": -0.13673450188201053,
+        "4. > 3": 0.43515668593685847
+      }
+    },
+    "DEMO_CHILDREN": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        1.0,
+        2.0
+      ],
+      "woe": {
+        "1. <= 0": 0.0470890451701347,
+        "2. 0 to 1": -0.1133521158134827,
+        "3. 1 to 2": -0.06084014479978997,
+        "4. > 2": -0.2155744177754966
+      }
+    },
+    "DEMO_LIVES_WITH_PARENTS_OR_RENTS": {
+      "type": "numeric",
+      "bins": [
+        0.0
+      ],
+      "woe": {
+        "1. <= 0": 0.035474026743464955,
+        "2. > 0": -0.4272449959260902
+      }
+    },
+    "DEMO_OWNS_CAR": {
+      "type": "numeric",
+      "bins": [
+        0.0
+      ],
+      "woe": {
+        "1. <= 0": -0.05623125214615383,
+        "2. > 0": 0.11783955582145876
+      }
+    },
+    "DEMO_OWNS_HOME": {
+      "type": "numeric",
+      "bins": [
+        0.0
+      ],
+      "woe": {
+        "1. <= 0": -0.03435147168162568,
+        "2. > 0": 0.015453182958501226
+      }
+    },
+    "DEMO_ADDRESS_MISMATCH": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        2.0
+      ],
+      "woe": {
+        "1. <= 0": 0.11126000460247301,
+        "2. 0 to 2": -0.28276960232950454,
+        "3. > 2": -0.4976614369193851
+      }
+    },
+    "DEMO_INCOME_PER_PERSON": {
+      "type": "numeric",
+      "bins": [
+        33750.0,
+        45000.0,
+        56250.0,
+        67500.0,
+        75000.0,
+        90000.0,
+        105750.0,
+        135000.0,
+        180000.0
+      ],
+      "woe": {
+        "1. <= 3.375e+04": -0.11562398247350274,
+        "2. 3.375e+04 to 4.5e+04": -0.07008207350940092,
+        "3. 4.5e+04 to 5.625e+04": -0.02519172732917549,
+        "4. 5.625e+04 to 6.75e+04": 0.031136300592204118,
+        "5. 6.75e+04 to 7.5e+04": -0.012750626040359989,
+        "6. 7.5e+04 to 9e+04": 0.008510401099724,
+        "7. 9e+04 to 1.058e+05": 0.10163981784051902,
+        "8. 1.058e+05 to 1.35e+05": 0.05584460982489645,
+        "9. 1.35e+05 to 1.8e+05": 0.018647343918352398,
+        "10. > 1.8e+05": 0.09596492791709332,
+        "Missing": -0.8227073244920383
+      }
+    },
+    "PRODPARAM_AMT_CREDIT": {
+      "type": "numeric",
+      "bins": [
+        180000.0,
+        254700.0,
+        306000.0,
+        432567.0,
+        513531.0,
+        604413.0,
+        755190.0,
+        900000.0,
+        1133748.0
+      ],
+      "woe": {
+        "1. <= 1.8e+05": 0.1902399497504662,
+        "2. 1.8e+05 to 2.547e+05": 0.03519221130984681,
+        "3. 2.547e+05 to 3.06e+05": -0.006290289893630326,
+        "4. 3.06e+05 to 4.326e+05": -0.25685082474177684,
+        "5. 4.326e+05 to 5.135e+05": -0.2175896156511512,
+        "6. 5.135e+05 to 6.044e+05": -0.27908042999015875,
+        "7. 6.044e+05 to 7.552e+05": -0.053205387278867436,
+        "8. 7.552e+05 to 9e+05": 0.1583193779528896,
+        "9. 9e+05 to 1.134e+06": 0.18215267908237445,
+        "10. > 1.134e+06": 0.4556505447959425
+      }
+    },
+    "PRODPARAM_AMT_ANNUITY": {
+      "type": "numeric",
+      "bins": [
+        11074.5,
+        14683.5,
+        18175.5,
+        21888.0,
+        24903.0,
+        28048.5,
+        32017.5,
+        37606.5,
+        46044.0
+      ],
+      "woe": {
+        "1. <= 1.107e+04": 0.12754095049112335,
+        "2. 1.107e+04 to 1.468e+04": 0.17804743864724273,
+        "3. 1.468e+04 to 1.818e+04": -0.029742914244766494,
+        "4. 1.818e+04 to 2.189e+04": -0.11154957967478724,
+        "5. 2.189e+04 to 2.49e+04": -0.07549965521776487,
+        "6. 2.49e+04 to 2.805e+04": -0.10991243715008252,
+        "7. 2.805e+04 to 3.202e+04": -0.2520421182191232,
+        "8. 3.202e+04 to 3.761e+04": -0.04733475871770574,
+        "9. 3.761e+04 to 4.604e+04": 0.07227437153340187,
+        "10. > 4.604e+04": 0.36498084384769003,
+        "Missing": 0.4010681071300773
+      }
+    },
+    "PRODPARAM_AMT_GOODS_PRICE": {
+      "type": "numeric",
+      "bins": [
+        180000.0,
+        225000.0,
+        270000.0,
+        378000.0,
+        450000.0,
+        526500.0,
+        675000.0,
+        823500.0,
+        1102500.0
+      ],
+      "woe": {
+        "1. <= 1.8e+05": 0.10298400674959858,
+        "2. 1.8e+05 to 2.25e+05": -0.08403336931315386,
+        "3. 2.25e+05 to 2.7e+05": 0.028264167250149127,
+        "4. 2.7e+05 to 3.78e+05": -0.2794977910761241,
+        "5. 3.78e+05 to 4.5e+05": -0.5587201221514168,
+        "6. 4.5e+05 to 5.265e+05": 0.2147654924524575,
+        "7. 5.265e+05 to 6.75e+05": -0.04402946650420683,
+        "8. 6.75e+05 to 8.235e+05": 0.3966204280181722,
+        "9. 8.235e+05 to 1.102e+06": 0.25615876966119633,
+        "10. > 1.102e+06": 0.5299621483928623,
+        "Missing": 0.0014681184743110562
+      }
+    },
+    "PRODPARAM_WEEKDAY_APPR_PROCESS_START": {
+      "type": "categorical",
+      "bins": [
+        "TUESDAY",
+        "WEDNESDAY",
+        "THURSDAY",
+        "MONDAY",
+        "FRIDAY",
+        "SATURDAY",
+        "SUNDAY"
+      ],
+      "woe": {
+        "TUESDAY": -0.04173650611080831,
+        "THURSDAY": -0.018350362888771916,
+        "FRIDAY": -0.0147796155653281,
+        "WEDNESDAY": -0.009286259864543376,
+        "SUNDAY": -0.008457447216659166,
+        "MONDAY": 0.05140668549822146,
+        "SATURDAY": 0.06162690240188396
+      }
+    },
+    "PRODPARAM_HOUR_APPR_PROCESS_START": {
+      "type": "numeric",
+      "bins": [
+        8.0,
+        9.0,
+        10.0,
+        11.0,
+        12.0,
+        13.0,
+        14.0,
+        15.0,
+        16.0
+      ],
+      "woe": {
+        "1. <= 8": -0.19783865971011155,
+        "2. 8 to 9": -0.023669681108705515,
+        "3. 9 to 10": 0.021140440808615428,
+        "4. 10 to 11": -0.020354132214302604,
+        "5. 11 to 12": -0.002342269697378357,
+        "6. 12 to 13": -0.016408688394915345,
+        "7. 13 to 14": 0.020119393612353462,
+        "8. 14 to 15": 0.06223751406346317,
+        "9. 15 to 16": 0.09930735374979022,
+        "10. > 16": 0.19495087149439924
+      }
+    },
+    "PRODPARAM_FLAG_DOCUMENT_3": {
+      "type": "numeric",
+      "bins": [
+        0.0
+      ],
+      "woe": {
+        "1. <= 0": 0.2863373286256388,
+        "2. > 0": -0.09887987486188869
+      }
+    },
+    "PRODPARAM_FLAG_DOCUMENT_5": {
+      "type": "numeric",
+      "bins": [
+        0.0
+      ],
+      "woe": {
+        "1. <= 0": 8.142125147851686e-07,
+        "2. > 0": -5.2972177095384886e-05
+      }
+    },
+    "PRODPARAM_FLAG_DOCUMENT_6": {
+      "type": "numeric",
+      "bins": [
+        0.0
+      ],
+      "woe": {
+        "1. <= 0": -0.030176675686126576,
+        "2. > 0": 0.37246924400995246
+      }
+    },
+    "PRODPARAM_FLAG_DOCUMENT_8": {
+      "type": "numeric",
+      "bins": [
+        0.0
+      ],
+      "woe": {
+        "1. <= 0": -0.009255327357610331,
+        "2. > 0": 0.11052221298544447
+      }
+    },
+    "PRODPARAM_CREDIT_INCOME": {
+      "type": "numeric",
+      "bins": [
+        1.3324999809265137,
+        1.8181818723678589,
+        2.2639999389648438,
+        2.766279935836792,
+        3.267272710800171,
+        3.9064667224884033,
+        4.732492923736561,
+        5.769230842590332,
+        7.487500190734863
+      ],
+      "woe": {
+        "1. <= 1.332": 0.18455829911686755,
+        "2. 1.332 to 1.818": 0.05264230471748615,
+        "3. 1.818 to 2.264": -0.012949290583097241,
+        "4. 2.264 to 2.766": -0.164709966500206,
+        "5. 2.766 to 3.267": -0.0729917091284504,
+        "6. 3.267 to 3.906": -0.14379178873785284,
+        "7. 3.906 to 4.732": -0.07345676002386246,
+        "8. 4.732 to 5.769": 0.04795836399211478,
+        "9. 5.769 to 7.488": 0.08567845577611206,
+        "10. > 7.488": 0.14933349901153053
+      }
+    },
+    "PRODPARAM_ANNUITY_INCOME": {
+      "type": "numeric",
+      "bins": [
+        0.07999999821186066,
+        0.10356000065803528,
+        0.12485767826437949,
+        0.14392785727977753,
+        0.16300000250339508,
+        0.18582028448581694,
+        0.21250000596046448,
+        0.2467000037431717,
+        0.3017500042915344
+      ],
+      "woe": {
+        "1. <= 0.08": 0.1472821988966152,
+        "2. 0.08 to 0.1036": 0.10890167187374514,
+        "3. 0.1036 to 0.1249": 0.029584696827365267,
+        "4. 0.1249 to 0.1439": 0.03663649903332083,
+        "5. 0.1439 to 0.163": 0.0048682173776160445,
+        "6. 0.163 to 0.1858": -0.04911772345428292,
+        "7. 0.1858 to 0.2125": -0.042379371803698496,
+        "8. 0.2125 to 0.2467": -0.09403377161585767,
+        "9. 0.2467 to 0.3018": -0.10968606637419631,
+        "10. > 0.3018": -0.007823292501439837,
+        "Missing": 0.4010681071300773
+      }
+    },
+    "PRODPARAM_CREDIT_GOODS": {
+      "type": "numeric",
+      "bins": [
+        1.0,
+        1.0791983604431152,
+        1.1188000440597534,
+        1.1452000141143799,
+        1.1683000326156616,
+        1.2111999988555908,
+        1.2771999835968018
+      ],
+      "woe": {
+        "1. <= 1": 0.18621162481475187,
+        "2. 1 to 1.079": 0.527706720399134,
+        "3. 1.079 to 1.119": 0.1910633567370669,
+        "4. 1.119 to 1.145": 0.20928262079362,
+        "5. 1.145 to 1.168": -0.09198874511591548,
+        "6. 1.168 to 1.211": -0.23024831461723072,
+        "7. 1.211 to 1.277": -0.22594624856249537,
+        "8. > 1.277": -0.5061246513434541,
+        "Missing": 0.0014069000505460645
+      }
+    },
+    "PRODPARAM_CREDIT_TERM": {
+      "type": "numeric",
+      "bins": [
+        10.527065372467042,
+        14.656848335266115,
+        17.773746490478516,
+        19.536718368530273,
+        20.0,
+        21.964779663085928,
+        25.214469528198244,
+        30.143117904663086,
+        34.0631217956543
+      ],
+      "woe": {
+        "1. <= 10.53": 0.5226681116665163,
+        "2. 10.53 to 14.66": -0.37844945457294366,
+        "3. 14.66 to 17.77": -0.23606399826303112,
+        "4. 17.77 to 19.54": -0.23432298452804923,
+        "5. 19.54 to 20": 0.3450983872743399,
+        "6. 20 to 21.96": -0.6358913781102444,
+        "7. 21.96 to 25.21": 0.4930629242039143,
+        "8. 25.21 to 30.14": 0.11475713514663731,
+        "9. 30.14 to 34.06": 0.1546581875415479,
+        "10. > 34.06": 0.35558465644710086,
+        "Missing": 0.4010681071300773
+      }
+    },
+    "PRODPARAM_IS_REVOLVING": {
+      "type": "numeric",
+      "bins": [
+        0.0
+      ],
+      "woe": {
+        "1. <= 0": -0.03634760685627602,
+        "2. > 0": 0.4161807701698836
+      }
+    },
+    "PRODPARAM_EXTRA_CREDIT": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        17820.0,
+        39204.0,
+        59877.0,
+        88389.0,
+        117612.0,
+        161982.0
+      ],
+      "woe": {
+        "1. <= 0": 0.18621162481475187,
+        "2. 0 to 1.782e+04": 0.434692314409453,
+        "3. 1.782e+04 to 3.92e+04": 0.09281755709932825,
+        "4. 3.92e+04 to 5.988e+04": -0.1646719918719145,
+        "5. 5.988e+04 to 8.839e+04": -0.21566143306358465,
+        "6. 8.839e+04 to 1.176e+05": -0.19708577713830303,
+        "7. 1.176e+05 to 1.62e+05": -0.1509770523850005,
+        "8. > 1.62e+05": -0.08896548017503261,
+        "Missing": 0.0014069000505460645
+      }
+    },
+    "PRODPARAM_GOODS_TERM": {
+      "type": "numeric",
+      "bins": [
+        9.956192970275879,
+        12.657159805297852,
+        14.83679485321045,
+        16.975046157836914,
+        19.471202850341797,
+        20.0,
+        22.333890914916992,
+        25.80645179748535,
+        29.76531219482422
+      ],
+      "woe": {
+        "1. <= 9.956": 0.2709032290159158,
+        "2. 9.956 to 12.66": -0.41928873302019476,
+        "3. 12.66 to 14.84": -0.4033409966239361,
+        "4. 14.84 to 16.98": -0.298633130171011,
+        "5. 16.98 to 19.47": -0.06304977848178152,
+        "6. 19.47 to 20": 0.36415816781207405,
+        "7. 20 to 22.33": -0.07735865800537947,
+        "8. 22.33 to 25.81": 0.27677301978613517,
+        "9. 25.81 to 29.77": 0.28407750140356297,
+        "10. > 29.77": 0.42874891415965083,
+        "Missing": 0.05608920295453641
+      }
+    },
+    "PRODPARAM_GOODS_INCOME": {
+      "type": "numeric",
+      "bins": [
+        1.2000000476837158,
+        1.6666666269302368,
+        2.0,
+        2.5,
+        2.941176414489746,
+        3.4166667461395264,
+        4.166666507720947,
+        5.048548126220723,
+        6.666666507720947
+      ],
+      "woe": {
+        "1. <= 1.2": 0.1166990078812193,
+        "2. 1.2 to 1.667": -0.011783720086386838,
+        "3. 1.667 to 2": -0.07241142569858047,
+        "4. 2 to 2.5": -0.1912534841202154,
+        "5. 2.5 to 2.941": -0.08258753644403537,
+        "6. 2.941 to 3.417": -0.10096874277797535,
+        "7. 3.417 to 4.167": -0.05798066287823911,
+        "8. 4.167 to 5.049": 0.055096268449010236,
+        "9. 5.049 to 6.667": 0.18162129135202054,
+        "10. > 6.667": 0.23606393018393793,
+        "Missing": 0.0014681184743110562
+      }
+    },
+    "PRODPARAM_CREDIT_TERM_CASH": {
+      "type": "numeric",
+      "bins": [
+        10.235103607177734,
+        13.754258155822754,
+        16.488855361938477,
+        19.09927215576172,
+        20.67685317993164,
+        23.49070091247558,
+        26.258098602294922,
+        30.8134765625,
+        34.07253646850586
+      ],
+      "woe": {
+        "1. <= 10.24": 0.48447441135672004,
+        "2. 10.24 to 13.75": -0.4452869987893999,
+        "3. 13.75 to 16.49": -0.2428245264539299,
+        "4. 16.49 to 19.1": -0.12270887513793263,
+        "5. 19.1 to 20.68": -0.4858958978533273,
+        "6. 20.68 to 23.49": -0.11816315220156684,
+        "7. 23.49 to 26.26": 0.31148414462581203,
+        "8. 26.26 to 30.81": 0.18517176699029955,
+        "9. 30.81 to 34.07": 0.15347342817457588,
+        "10. > 34.07": 0.35135262624626845,
+        "Missing": 0.416937129762662
+      }
+    },
+    "EXT_SOURCE_1": {
+      "type": "numeric",
+      "bins": [
+        0.2116039589047432,
+        0.29527601003646853,
+        0.3680282860994339,
+        0.43731876611709597,
+        0.5052996873855591,
+        0.5723410964012146,
+        0.6394514262676237,
+        0.7097660660743713,
+        0.7864151000976562
+      ],
+      "woe": {
+        "1. <= 0.2116": -0.8763437914812078,
+        "2. 0.2116 to 0.2953": -0.42979241519482675,
+        "3. 0.2953 to 0.368": -0.11177060236859475,
+        "4. 0.368 to 0.4373": -0.04783457115129441,
+        "5. 0.4373 to 0.5053": 0.20339738367623061,
+        "6. 0.5053 to 0.5723": 0.35389318618633275,
+        "7. 0.5723 to 0.6395": 0.45319892394790495,
+        "8. 0.6395 to 0.7098": 0.7176730731246639,
+        "9. 0.7098 to 0.7864": 0.9025657818398554,
+        "10. > 0.7864": 1.201947192074831,
+        "Missing": -0.06259879326030994
+      }
+    },
+    "EXT_SOURCE_2": {
+      "type": "numeric",
+      "bins": [
+        0.2153749018907547,
+        0.33990997076034546,
+        0.4403062522411346,
+        0.5119994282722473,
+        0.5658378601074219,
+        0.6080465912818909,
+        0.6456536650657654,
+        0.6820640563964844,
+        0.7218579649925232
+      ],
+      "woe": {
+        "1. <= 0.2154": -0.9201330728655782,
+        "2. 0.2154 to 0.3399": -0.45311240180775375,
+        "3. 0.3399 to 0.4403": -0.2530735664037796,
+        "4. 0.4403 to 0.512": -0.035670965580652574,
+        "5. 0.512 to 0.5658": 0.11314447552257877,
+        "6. 0.5658 to 0.608": 0.20067268303694263,
+        "7. 0.608 to 0.6457": 0.34811389934832404,
+        "8. 0.6457 to 0.6821": 0.5170488357030399,
+        "9. 0.6821 to 0.7219": 0.6891567547589533,
+        "10. > 0.7219": 1.0362544553551272,
+        "Missing": 0.0403901210593147
+      }
+    },
+    "EXT_SOURCE_3": {
+      "type": "numeric",
+      "bins": [
+        0.22888341546058655,
+        0.3312508761882782,
+        0.4083588421344757,
+        0.4758498966693878,
+        0.5352762341499329,
+        0.5919766426086426,
+        0.6430255770683289,
+        0.6940926313400269,
+        0.7490217089653015
+      ],
+      "woe": {
+        "1. <= 0.2289": -1.0504235109367477,
+        "2. 0.2289 to 0.3313": -0.4985065746679044,
+        "3. 0.3313 to 0.4084": -0.22822072208282376,
+        "4. 0.4084 to 0.4758": 0.03193597377357583,
+        "5. 0.4758 to 0.5353": 0.28571147549156256,
+        "6. 0.5353 to 0.592": 0.46904119648545767,
+        "7. 0.592 to 0.643": 0.5490309440706511,
+        "8. 0.643 to 0.6941": 0.710644952999782,
+        "9. 0.6941 to 0.749": 0.9078059847755211,
+        "10. > 0.749": 0.9564777440452927,
+        "Missing": -0.15226555228308955
+      }
+    },
+    "EXT_MEAN": {
+      "type": "numeric",
+      "bins": [
+        0.3042359173297882,
+        0.38438408374786376,
+        0.4392396867275238,
+        0.4839451670646668,
+        0.5243186950683594,
+        0.5636036634445191,
+        0.6021905422210694,
+        0.6436960935592652,
+        0.6922943472862244
+      ],
+      "woe": {
+        "1. <= 0.3042": -1.2145765671805158,
+        "2. 0.3042 to 0.3844": -0.669345169291463,
+        "3. 0.3844 to 0.4392": -0.2783233630915024,
+        "4. 0.4392 to 0.4839": -0.0053309878423585646,
+        "5. 0.4839 to 0.5243": 0.20253406856114642,
+        "6. 0.5243 to 0.5636": 0.4145845583954071,
+        "7. 0.5636 to 0.6022": 0.7631889323192429,
+        "8. 0.6022 to 0.6437": 0.8359359687514601,
+        "9. 0.6437 to 0.6923": 1.052804392971329,
+        "10. > 0.6923": 1.4606161074759108,
+        "Missing": -0.15622839101425443
+      }
+    },
+    "EXT_MIN": {
+      "type": "numeric",
+      "bins": [
+        0.14362717866897584,
+        0.22000226676464082,
+        0.2823891341686249,
+        0.34327396750450134,
+        0.40351182222366333,
+        0.46327531337738037,
+        0.5222756862640381,
+        0.5818440198898317,
+        0.6479965448379517
+      ],
+      "woe": {
+        "1. <= 0.1436": -1.1103808114472984,
+        "2. 0.1436 to 0.22": -0.5379634228339397,
+        "3. 0.22 to 0.2824": -0.31616613681420536,
+        "4. 0.2824 to 0.3433": -0.020447204613181502,
+        "5. 0.3433 to 0.4035": 0.1285490430031714,
+        "6. 0.4035 to 0.4633": 0.3908376927049653,
+        "7. 0.4633 to 0.5223": 0.5678944986088247,
+        "8. 0.5223 to 0.5818": 0.730679659164118,
+        "9. 0.5818 to 0.648": 0.8975069993594131,
+        "10. > 0.648": 1.1932400825681326,
+        "Missing": -0.15622839101425443
+      }
+    },
+    "EXT_MAX": {
+      "type": "numeric",
+      "bins": [
+        0.397426849603653,
+        0.5059856414794922,
+        0.5682698488235474,
+        0.6126698851585388,
+        0.6484203934669495,
+        0.6801388263702393,
+        0.7093891501426697,
+        0.740799069404602,
+        0.7805710315704346
+      ],
+      "woe": {
+        "1. <= 0.3974": -1.114291380755317,
+        "2. 0.3974 to 0.506": -0.5559718279461286,
+        "3. 0.506 to 0.5683": -0.226518772640797,
+        "4. 0.5683 to 0.6127": -0.021882472900223746,
+        "5. 0.6127 to 0.6484": 0.16243372741633677,
+        "6. 0.6484 to 0.6801": 0.33334875114331797,
+        "7. 0.6801 to 0.7094": 0.5142100078519504,
+        "8. 0.7094 to 0.7408": 0.7564050754710806,
+        "9. 0.7408 to 0.7806": 0.8926766799630945,
+        "10. > 0.7806": 1.0891756701688273,
+        "Missing": -0.15622839101425443
+      }
+    },
+    "EXT_MISSING": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        1.0
+      ],
+      "woe": {
+        "1. <= 0": 0.11389823198971182,
+        "2. 0 to 1": -0.01691391493276184,
+        "3. > 1": -0.22714663724215806
+      }
+    },
+    "EXT_LOW_COUNT": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        1.0
+      ],
+      "woe": {
+        "1. <= 0": 0.5194115952511141,
+        "2. 0 to 1": -0.4782009131351433,
+        "3. > 1": -1.2776228590913006,
+        "Missing": -0.15644267505432535
+      }
+    },
+    "EXT_COMBINE_EXT_SCORE": {
+      "type": "numeric",
+      "bins": [
+        0.8334420323371887,
+        0.8816596195101738,
+        0.908814612776041,
+        0.9262852743268013,
+        0.9389139227569103,
+        0.9496559090912342,
+        0.9602179974317551,
+        0.9692388493567705,
+        0.9776227176189423
+      ],
+      "woe": {
+        "1. <= 0.8334": -1.2447213287725085,
+        "2. 0.8334 to 0.8817": -0.6652026175896034,
+        "3. 0.8817 to 0.9088": -0.28535284832284125,
+        "4. 0.9088 to 0.9263": -0.019887128350056165,
+        "5. 0.9263 to 0.9389": 0.23560312556470475,
+        "6. 0.9389 to 0.9497": 0.4470111639149721,
+        "7. 0.9497 to 0.9602": 0.6716041815074308,
+        "8. 0.9602 to 0.9692": 0.8503673345547699,
+        "9. 0.9692 to 0.9776": 1.1959137243720042,
+        "10. > 0.9776": 1.5720718527566588
+      }
+    },
+    "BUREAU_AMT_REQ_CREDIT_BUREAU_HOUR": {
+      "type": "numeric",
+      "bins": [],
+      "woe": {
+        "1. <= inf": 0.04887855219128449,
+        "Missing": -0.27439529514736327
+      }
+    },
+    "BUREAU_AMT_REQ_CREDIT_BUREAU_DAY": {
+      "type": "numeric",
+      "bins": [],
+      "woe": {
+        "1. <= inf": 0.04887855219128449,
+        "Missing": -0.27439529514736327
+      }
+    },
+    "BUREAU_AMT_REQ_CREDIT_BUREAU_WEEK": {
+      "type": "numeric",
+      "bins": [
+        0.0
+      ],
+      "woe": {
+        "1. <= 0": 0.04855271654020263,
+        "2. > 0": 0.058580038183305976,
+        "Missing": -0.274364677552973
+      }
+    },
+    "BUREAU_AMT_REQ_CREDIT_BUREAU_MON": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        1.0
+      ],
+      "woe": {
+        "1. <= 0": 0.039284800508793745,
+        "2. 0 to 1": 0.05071904956888028,
+        "3. > 1": 0.2643069462549707,
+        "Missing": -0.274334061076497
+      }
+    },
+    "BUREAU_AMT_REQ_CREDIT_BUREAU_QRT": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        1.0
+      ],
+      "woe": {
+        "1. <= 0": 0.029273046337052917,
+        "2. 0 to 1": 0.2288609283185156,
+        "3. > 1": -0.031744490181482385,
+        "Missing": -0.274334061076497
+      }
+    },
+    "BUREAU_AMT_REQ_CREDIT_BUREAU_YEAR": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0
+      ],
+      "woe": {
+        "1. <= 0": 0.12570149835686686,
+        "2. 0 to 1": 0.1078377708238133,
+        "3. 1 to 2": 0.0037478497008265658,
+        "4. 2 to 3": -0.006615477098873342,
+        "5. 3 to 4": 0.00027008591893258014,
+        "6. > 4": -0.08613197343974234,
+        "Missing": -0.2742422183538013
+      }
+    },
+    "BUREAU_COUNT": {
+      "type": "numeric",
+      "bins": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        7.0,
+        8.0,
+        11.0
+      ],
+      "woe": {
+        "1. <= 1": -0.05405288922443378,
+        "2. 1 to 2": 0.0420360508510317,
+        "3. 2 to 3": 0.07749173447626898,
+        "4. 3 to 4": 0.12962885520273662,
+        "5. 4 to 5": 0.058154817797692854,
+        "6. 5 to 7": 0.12085771870012335,
+        "7. 7 to 8": 0.07603714567712264,
+        "8. 8 to 11": 0.020093571442120452,
+        "9. > 11": -0.031164402421075606,
+        "Missing": -0.2489190302481554
+      }
+    },
+    "BUREAU_ACTIVE": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0
+      ],
+      "woe": {
+        "1. <= 0": 0.40958304729010625,
+        "2. 0 to 1": 0.1398654432179705,
+        "3. 1 to 2": 0.08527159098450676,
+        "4. 2 to 3": -0.0247056395747191,
+        "5. 3 to 4": -0.18637956355530816,
+        "6. > 4": -0.4403642519627885,
+        "Missing": -0.24901086291234092
+      }
+    },
+    "BUREAU_ACTIVE_SHARE": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        0.125,
+        0.25,
+        0.3333333333333333,
+        0.375,
+        0.5,
+        0.6666666666666666
+      ],
+      "woe": {
+        "1. <= 0": 0.4096442701837163,
+        "2. 0 to 0.125": 0.5830879934492547,
+        "3. 0.125 to 0.25": 0.4134573505705497,
+        "4. 0.25 to 0.3333": 0.22942507928460212,
+        "5. 0.3333 to 0.375": 0.038107258589208076,
+        "6. 0.375 to 0.5": 0.002797747357788819,
+        "7. 0.5 to 0.6667": -0.24501813156727748,
+        "8. > 0.6667": -0.3882760035709447,
+        "Missing": -0.248949640018731
+      }
+    },
+    "BUREAU_DEBT": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        16145.550000000007,
+        88475.40000000002,
+        185275.9140625,
+        325465.2,
+        535118.8499999999,
+        882765.9000000001,
+        1639987.6500000022
+      ],
+      "woe": {
+        "1. <= 0": 0.4212318223583999,
+        "2. 0 to 1.615e+04": 0.012945740705545127,
+        "3. 1.615e+04 to 8.848e+04": 0.012099728325837734,
+        "4. 8.848e+04 to 1.853e+05": -0.0020533637561375687,
+        "5. 1.853e+05 to 3.255e+05": -0.06095349987875041,
+        "6. 3.255e+05 to 5.351e+05": -0.07578464651576904,
+        "7. 5.351e+05 to 8.828e+05": -0.13995981696535742,
+        "8. 8.828e+05 to 1.64e+06": -0.16239099574738622,
+        "9. > 1.64e+06": -0.1106593298916085,
+        "Missing": -0.1894897290393301
+      }
+    },
+    "BUREAU_YEARS_SINCE_LAST": {
+      "type": "numeric",
+      "bins": [
+        0.18356164383561643,
+        0.32054794520547947,
+        0.4684931506849315,
+        0.6301369863013698,
+        0.8246575342465754,
+        1.0657534246575342,
+        1.4273972602739726,
+        2.032876712328767,
+        3.208219178082192
+      ],
+      "woe": {
+        "1. <= 0.1836": -0.47972203879529446,
+        "2. 0.1836 to 0.3205": -0.1740439279969762,
+        "3. 0.3205 to 0.4685": -0.11088576045623429,
+        "4. 0.4685 to 0.6301": -0.1557666836340035,
+        "5. 0.6301 to 0.8247": 0.06848201923601381,
+        "6. 0.8247 to 1.066": 0.21171709094378424,
+        "7. 1.066 to 1.427": 0.30979600607503277,
+        "8. 1.427 to 2.033": 0.3555372195505478,
+        "9. 2.033 to 3.208": 0.49092301170404357,
+        "10. > 3.208": 0.3289689093015359,
+        "Missing": -0.2488884215949659
+      }
+    },
+    "BUREAU_COUNT_1Y": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        1.0,
+        2.0,
+        3.0
+      ],
+      "woe": {
+        "1. <= 0": 0.36026012048658895,
+        "2. 0 to 1": 0.056623428603679214,
+        "3. 1 to 2": -0.152052610275379,
+        "4. 2 to 3": -0.3860065427490384,
+        "5. > 3": -0.7341282844358943,
+        "Missing": -0.24904147603552643
+      }
+    },
+    "BUREAU_COUNT_2Y": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        5.0
+      ],
+      "woe": {
+        "1. <= 0": 0.4113430614458975,
+        "2. 0 to 1": 0.16898700102810668,
+        "3. 1 to 2": 0.07463491505421241,
+        "4. 2 to 3": -0.03337591928726697,
+        "5. 3 to 5": -0.16968952807275545,
+        "6. > 5": -0.6181470288573012,
+        "Missing": -0.24901086291234092
+      }
+    },
+    "BUREAU_AMOUNT_1Y": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        69435.0,
+        158189.3999999999,
+        303671.6999999994,
+        571500.0,
+        1200130.9500000014
+      ],
+      "woe": {
+        "1. <= 0": 0.3558814078507907,
+        "2. 0 to 6.944e+04": -0.12238232395261751,
+        "3. 6.944e+04 to 1.582e+05": 0.002284385730806001,
+        "4. 1.582e+05 to 3.037e+05": -0.023046544808576565,
+        "5. 3.037e+05 to 5.715e+05": -0.15074450258621572,
+        "6. 5.715e+05 to 1.2e+06": -0.26470869051600165,
+        "7. > 1.2e+06": -0.24946905745440617,
+        "Missing": -0.24898025090676756
+      }
+    },
+    "BUREAU_AMOUNT_2Y": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        90000.0,
+        183150.0,
+        320747.6875,
+        516986.99999999977,
+        810000.0,
+        1305000.0,
+        2313339.6000000015
+      ],
+      "woe": {
+        "1. <= 0": 0.40122955686322725,
+        "2. 0 to 9e+04": -0.06369228962827057,
+        "3. 9e+04 to 1.832e+05": 0.16091382109226504,
+        "4. 1.832e+05 to 3.207e+05": 0.07349542595896776,
+        "5. 3.207e+05 to 5.17e+05": 0.04403020169973223,
+        "6. 5.17e+05 to 8.1e+05": -0.01167996221777065,
+        "7. 8.1e+05 to 1.305e+06": -0.12116616231903644,
+        "8. 1.305e+06 to 2.313e+06": -0.17536744381062816,
+        "9. > 2.313e+06": -0.11922000474872022,
+        "Missing": -0.2489190302481554
+      }
+    },
+    "BUREAU_DEBT_RATIO": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        0.03567264676094054,
+        0.1619899183511734,
+        0.2762923836708069,
+        0.3822089076042174,
+        0.49229487180709836,
+        0.6156587719917297,
+        0.7808009147644043
+      ],
+      "woe": {
+        "1. <= 0": 0.42931065251805,
+        "2. 0 to 0.03567": 0.49042099541848244,
+        "3. 0.03567 to 0.162": 0.4103499115825217,
+        "4. 0.162 to 0.2763": 0.33739586467938343,
+        "5. 0.2763 to 0.3822": 0.1659766190512932,
+        "6. 0.3822 to 0.4923": -0.05933127589015715,
+        "7. 0.4923 to 0.6157": -0.17445525290794134,
+        "8. 0.6157 to 0.7808": -0.3980003797978663,
+        "9. > 0.7808": -0.5865005154324425,
+        "Missing": -0.18589540514582686
+      }
+    },
+    "BUREAU_MAX_DPD_L3M": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        1.0
+      ],
+      "woe": {
+        "1. <= 0": 0.06542523647066109,
+        "2. 0 to 1": -0.5373617450085035,
+        "3. > 1": -0.574042426086098,
+        "Missing": 0.000598154317555071
+      }
+    },
+    "BUREAU_OVERDUE_L3M": {
+      "type": "numeric",
+      "bins": [
+        0.0
+      ],
+      "woe": {
+        "1. <= 0": 0.06539461999418553,
+        "2. > 0": -0.5428826014204255,
+        "Missing": 0.0005675378410795053
+      }
+    },
+    "BUREAU_MAX_DPD_L6M": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        1.0
+      ],
+      "woe": {
+        "1. <= 0": 0.08577989302214913,
+        "2. 0 to 1": -0.4781248841381526,
+        "3. > 1": -0.5690755333294235,
+        "Missing": 0.0008156119426530613
+      }
+    },
+    "BUREAU_OVERDUE_L6M": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        1.0
+      ],
+      "woe": {
+        "1. <= 0": 0.08577989302214913,
+        "2. 0 to 1": -0.3789634569407565,
+        "3. > 1": -0.592576218928682,
+        "Missing": 0.0008156119426530613
+      }
+    },
+    "BUREAU_MAX_DPD_L12M": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        1.0,
+        31.0
+      ],
+      "woe": {
+        "1. <= 0": 0.10355472427783201,
+        "2. 0 to 1": -0.3943259019959336,
+        "3. 1 to 31": -0.4760452195449315,
+        "4. > 31": -0.4470495542755338,
+        "Missing": 0.00038355845785107497
+      }
+    },
+    "BUREAU_OVERDUE_L12M": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        1.0
+      ],
+      "woe": {
+        "1. <= 0": 0.10352410891919507,
+        "2. 0 to 1": -0.26739580584821154,
+        "3. > 1": -0.4956307677011872,
+        "Missing": 0.00035294309921426575
+      }
+    },
+    "BUREAU_MAX_DPD_L2Y": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        1.0,
+        31.0
+      ],
+      "woe": {
+        "1. <= 0": 0.12388803915470845,
+        "2. 0 to 1": -0.32787458057689295,
+        "3. 1 to 31": -0.36011235430567035,
+        "4. > 31": -0.388557901064456,
+        "Missing": 4.702549544856932e-05
+      }
+    },
+    "BUREAU_MAX_DPD_L5Y": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        1.0,
+        31.0,
+        91.0
+      ],
+      "woe": {
+        "1. <= 0": 0.1360692236196567,
+        "2. 0 to 1": -0.23507371403047994,
+        "3. 1 to 31": -0.1293442627477346,
+        "4. 31 to 91": -0.2673345762487014,
+        "5. > 91": -0.4347572425812705,
+        "Missing": -0.0013485299781013636
+      }
+    },
+    "BUREAU_DPD_NOW": {
+      "type": "numeric",
+      "bins": [
+        0.0
+      ],
+      "woe": {
+        "1. <= 0": -0.0020379341025330137,
+        "2. > 0": -0.7575169768642795,
+        "Missing": 0.043716945865920474
+      }
+    },
+    "BUREAU_CONSUMER_ACTIVE": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        1.0,
+        2.0
+      ],
+      "woe": {
+        "1. <= 0": 0.26396728972772165,
+        "2. 0 to 1": 0.024380669572172508,
+        "3. 1 to 2": -0.0944920522822916,
+        "4. > 2": -0.31743659685135694,
+        "Missing": -0.2490720902763998
+      }
+    },
+    "BUREAU_CONSUMER_DEBT": {
+      "type": "numeric",
+      "bins": [
+        21392.100000000006,
+        61379.514062500006,
+        115984.79999999999,
+        189171.34375000003,
+        294809.84375,
+        436684.125,
+        630000.0,
+        918838.8750000001,
+        1463005.7999999993
+      ],
+      "woe": {
+        "1. <= 2.139e+04": -0.021407903339973073,
+        "2. 2.139e+04 to 6.138e+04": -0.019917229737183906,
+        "3. 6.138e+04 to 1.16e+05": 0.04443588089143062,
+        "4. 1.16e+05 to 1.892e+05": 0.08121573186003973,
+        "5. 1.892e+05 to 2.948e+05": -0.07244884289288221,
+        "6. 2.948e+05 to 4.367e+05": -0.017052954897924022,
+        "7. 4.367e+05 to 6.3e+05": -0.0722024312610065,
+        "8. 6.3e+05 to 9.188e+05": -0.1740200185903428,
+        "9. 9.188e+05 to 1.463e+06": -0.1803244612555779,
+        "10. > 1.463e+06": -0.28194049030364193,
+        "Missing": 0.0751777651541809
+      }
+    },
+    "BUREAU_CONSUMER_UTIL": {
+      "type": "numeric",
+      "bins": [
+        0.15806928277015686,
+        0.3616930842399597,
+        0.5059857368469238,
+        0.609279453754425,
+        0.6964799761772156,
+        0.7731351256370544,
+        0.8403344750404358,
+        0.8987278938293457,
+        0.9539787173271179
+      ],
+      "woe": {
+        "1. <= 0.1581": 0.158424546164606,
+        "2. 0.1581 to 0.3617": 0.2712303781736531,
+        "3. 0.3617 to 0.506": 0.2503691348473801,
+        "4. 0.506 to 0.6093": 0.16004005540126048,
+        "5. 0.6093 to 0.6965": 0.07300016228402026,
+        "6. 0.6965 to 0.7731": -0.0725720714820709,
+        "7. 0.7731 to 0.8403": -0.15402413335528006,
+        "8. 0.8403 to 0.8987": -0.26508177408309697,
+        "9. 0.8987 to 0.954": -0.42230503466810965,
+        "10. > 0.954": -0.47628925543309036,
+        "Missing": 0.07511819222246392
+      }
+    },
+    "BUREAU_CARD_ACTIVE": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        1.0,
+        2.0
+      ],
+      "woe": {
+        "1. <= 0": 0.21238085805155332,
+        "2. 0 to 1": 0.06881408404204754,
+        "3. 1 to 2": -0.15903060965138915,
+        "4. > 2": -0.3768861038620551,
+        "Missing": -0.2490720902763998
+      }
+    },
+    "BUREAU_CARD_DEBT": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        38294.10000000008,
+        84612.05859375,
+        134388.65,
+        196793.36718749997,
+        280321.3125000001,
+        445956.79999999993
+      ],
+      "woe": {
+        "1. <= 0": 0.4678774774730921,
+        "2. 0 to 3.829e+04": -0.12398616430009572,
+        "3. 3.829e+04 to 8.461e+04": -0.20386140001426212,
+        "4. 8.461e+04 to 1.344e+05": -0.19157591339353106,
+        "5. 1.344e+05 to 1.968e+05": -0.25299919864784465,
+        "6. 1.968e+05 to 2.803e+05": -0.26999296482828916,
+        "7. 2.803e+05 to 4.46e+05": -0.29550063304572377,
+        "8. > 4.46e+05": -0.35818534384519957,
+        "Missing": 0.05441832000381386
+      }
+    },
+    "BUREAU_CARD_UTIL": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        0.04738972410559656,
+        0.3382693231105805,
+        0.5783895254135132,
+        0.7624212384223938,
+        0.8861495852470397,
+        0.9505000114440918,
+        0.99449702501297
+      ],
+      "woe": {
+        "1. <= 0": 0.5518508688896278,
+        "2. 0 to 0.04739": 0.3876183939624969,
+        "3. 0.04739 to 0.3383": 0.29900389352363577,
+        "4. 0.3383 to 0.5784": 0.11364650447280306,
+        "5. 0.5784 to 0.7624": -0.03994826835087057,
+        "6. 0.7624 to 0.8861": -0.2823121439243564,
+        "7. 0.8861 to 0.9505": -0.3660209393743374,
+        "8. 0.9505 to 0.9945": -0.5471528312793265,
+        "9. > 0.9945": -0.7138179977403799,
+        "Missing": 0.05868052902302296
+      }
+    },
+    "BUREAU_BOTH_ACTIVE": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0
+      ],
+      "woe": {
+        "1. <= 0": 0.42208537341320485,
+        "2. 0 to 1": 0.12949985835181554,
+        "3. 1 to 2": 0.06525848183033289,
+        "4. 2 to 3": -0.04887115019735271,
+        "5. 3 to 4": -0.19102951755877048,
+        "6. > 4": -0.4590642301628632,
+        "Missing": -0.24901086291234092
+      }
+    },
+    "BUREAU_BOTH_DEBT": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        40135.5,
+        97614.0,
+        170214.30000000005,
+        264688.671875,
+        395980.19999999995,
+        577102.0499999999,
+        855427.7500000002,
+        1399173.0250000004
+      ],
+      "woe": {
+        "1. <= 0": 0.5212491337632339,
+        "2. 0 to 4.014e+04": -0.0064176805759916305,
+        "3. 4.014e+04 to 9.761e+04": 0.055402712662687405,
+        "4. 9.761e+04 to 1.702e+05": 0.006237316751838135,
+        "5. 1.702e+05 to 2.647e+05": -0.04393657289696735,
+        "6. 2.647e+05 to 3.96e+05": -0.07984291273263396,
+        "7. 3.96e+05 to 5.771e+05": -0.04723832299752659,
+        "8. 5.771e+05 to 8.554e+05": -0.14664764068542038,
+        "9. 8.554e+05 to 1.399e+06": -0.20625184396132895,
+        "10. > 1.399e+06": -0.31839848446721486,
+        "Missing": 0.07040429496842107
+      }
+    },
+    "BUREAU_BOTH_UTIL": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        0.2559029340744019,
+        0.43004806339740753,
+        0.5571119070053101,
+        0.658847987651825,
+        0.7434295535087586,
+        0.8205680608749389,
+        0.888659155368805,
+        0.9538827955722808
+      ],
+      "woe": {
+        "1. <= 0": 0.5702231537174421,
+        "2. 0 to 0.2559": 0.41879020926042004,
+        "3. 0.2559 to 0.43": 0.3946740531090841,
+        "4. 0.43 to 0.5571": 0.329726317699604,
+        "5. 0.5571 to 0.6588": 0.1061179611554288,
+        "6. 0.6588 to 0.7434": -0.02513135991133369,
+        "7. 0.7434 to 0.8206": -0.1662426939238694,
+        "8. 0.8206 to 0.8887": -0.35057286128429316,
+        "9. 0.8887 to 0.9539": -0.49648127537526765,
+        "10. > 0.9539": -0.5640983187652138,
+        "Missing": 0.07560588140487409
+      }
+    },
+    "BUREAU_NO_BUREAU": {
+      "type": "numeric",
+      "bins": [
+        0.0
+      ],
+      "woe": {
+        "1. <= 0": 0.04698839987231247,
+        "2. > 0": -0.24916393970590264
+      }
+    },
+    "BUREAU_TOTAL_DEBT_INCOME": {
+      "type": "numeric",
+      "bins": [
+        2.0691122293472293,
+        2.9456828594207765,
+        3.7739010095596317,
+        4.68422269821167,
+        5.692999839782715,
+        6.861736488342286,
+        8.34576091766357,
+        10.454660224914551,
+        14.381925010681158
+      ],
+      "woe": {
+        "1. <= 2.069": 0.35543846072744567,
+        "2. 2.069 to 2.946": 0.213378272748653,
+        "3. 2.946 to 3.774": 0.03620839365961825,
+        "4. 3.774 to 4.684": 0.02012545591941538,
+        "5. 4.684 to 5.693": 0.06469646148090953,
+        "6. 5.693 to 6.862": -0.028985483573748267,
+        "7. 6.862 to 8.346": 0.06462604886293932,
+        "8. 8.346 to 10.45": -0.03396602446303889,
+        "9. 10.45 to 14.38": -0.07746979391943959,
+        "10. > 14.38": -0.12177074043938357,
+        "Missing": -0.18945912038614024
+      }
+    },
+    "BUREAU_NEW_LOAN_SHARE": {
+      "type": "numeric",
+      "bins": [
+        0.2140118047595024,
+        0.35187880992889403,
+        0.4825530081987381,
+        0.6058444142341615,
+        0.7281740605831146,
+        0.849743127822876,
+        0.9690925538539886
+      ],
+      "woe": {
+        "1. <= 0.214": -0.05924575150335029,
+        "2. 0.214 to 0.3519": -0.20831265659790646,
+        "3. 0.3519 to 0.4826": -0.16548367553059704,
+        "4. 0.4826 to 0.6058": -0.14770002774304752,
+        "5. 0.6058 to 0.7282": -0.04673852695385427,
+        "6. 0.7282 to 0.8497": 0.029839064459630093,
+        "7. 0.8497 to 0.9691": 0.04165152098745248,
+        "8. > 0.9691": 0.39775078924725654,
+        "Missing": -0.1895203388099054
+      }
+    },
+    "BEHAV_INST_COUNT": {
+      "type": "numeric",
+      "bins": [
+        7.0,
+        10.0,
+        13.0,
+        18.0,
+        24.0,
+        31.0,
+        41.0,
+        57.0,
+        94.0
+      ],
+      "woe": {
+        "1. <= 7": -0.11181342513484145,
+        "2. 7 to 10": -0.17212256069196458,
+        "3. 10 to 13": -0.16140904664327604,
+        "4. 13 to 18": -0.010480465498957047,
+        "5. 18 to 24": -0.001972153259718067,
+        "6. 24 to 31": -0.017332990142239244,
+        "7. 31 to 41": 0.09057218792865364,
+        "8. 41 to 57": 0.06661352567001304,
+        "9. 57 to 94": 0.08727227186026293,
+        "10. > 94": 0.15784169000374076,
+        "Missing": 0.26462874778636286
+      }
+    },
+    "BEHAV_INST_LATE_SHARE": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        0.018867924528301886,
+        0.05,
+        0.09011224339093106,
+        0.15384615384615385,
+        0.26666666666666666
+      ],
+      "woe": {
+        "1. <= 0": 0.18638909308277615,
+        "2. 0 to 0.01887": 0.3698772085883473,
+        "3. 0.01887 to 0.05": 0.13360255183198294,
+        "4. 0.05 to 0.09011": -0.06322559873267748,
+        "5. 0.09011 to 0.1538": -0.15854663517319212,
+        "6. 0.1538 to 0.2667": -0.31710857773947315,
+        "7. > 0.2667": -0.4768064988388539,
+        "Missing": 0.26453691847456096
+      }
+    },
+    "BEHAV_INST_LATE30_SHARE": {
+      "type": "numeric",
+      "bins": [
+        0.0
+      ],
+      "woe": {
+        "1. <= 0": 0.012893840771535157,
+        "2. > 0": -0.32465837256642627,
+        "Missing": 0.2643838472698162
+      }
+    },
+    "BEHAV_INST_DPD_MEAN": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        0.03921568766236305,
+        0.1599999964237213,
+        0.375,
+        0.8333333134651184,
+        2.1591239213943503
+      ],
+      "woe": {
+        "1. <= 0": 0.18638909308277615,
+        "2. 0 to 0.03922": 0.3474395276633978,
+        "3. 0.03922 to 0.16": 0.023281282831489065,
+        "4. 0.16 to 0.375": -0.06139789088851169,
+        "5. 0.375 to 0.8333": -0.18464582381439193,
+        "6. 0.8333 to 2.159": -0.2738634189341893,
+        "7. > 2.159": -0.41102108807812565,
+        "Missing": 0.26453691847456096
+      }
+    },
+    "BEHAV_INST_MAX_DPD": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        1.0,
+        3.0,
+        7.0,
+        13.0,
+        26.0
+      ],
+      "woe": {
+        "1. <= 0": 0.18638909308277615,
+        "2. 0 to 1": 0.02796992788778216,
+        "3. 1 to 3": -0.039251539687171016,
+        "4. 3 to 7": -0.1470400447389299,
+        "5. 7 to 13": -0.2797409655184964,
+        "6. 13 to 26": -0.15435340280163815,
+        "7. > 26": -0.281801522180662,
+        "Missing": 0.26453691847456096
+      }
+    },
+    "BEHAV_INST_DAYS_EARLY_MEAN": {
+      "type": "numeric",
+      "bins": [
+        3.2173912525177,
+        4.807896232604981,
+        6.262438440322875,
+        7.769230842590332,
+        9.407407760620117,
+        11.2347427368164,
+        13.458333015441895,
+        16.55555534362793,
+        22.133333206176758
+      ],
+      "woe": {
+        "1. <= 3.217": -0.382331022989608,
+        "2. 3.217 to 4.808": -0.18594555655648054,
+        "3. 4.808 to 6.262": -0.08053527654380245,
+        "4. 6.262 to 7.769": -0.05089432807834626,
+        "5. 7.769 to 9.407": -0.02479821624737383,
+        "6. 9.407 to 11.23": 0.08162358078229823,
+        "7. 11.23 to 13.46": 0.09461722248302654,
+        "8. 13.46 to 16.56": 0.18613078451526166,
+        "9. 16.56 to 22.13": 0.25764182541637953,
+        "10. > 22.13": 0.1135786275568072,
+        "Missing": 0.26462874778636286
+      }
+    },
+    "BEHAV_INST_UNDERPAID_SHARE": {
+      "type": "numeric",
+      "bins": [],
+      "woe": {
+        "1. <= inf": -0.012792060042174707,
+        "Missing": 0.2643532296754258
+      }
+    },
+    "BEHAV_INST_UNPAID_RATIO": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        6.563896592926084e-10
+      ],
+      "woe": {
+        "1. <= 0": 0.033393130343575037,
+        "2. 0 to 6.564e-10": -0.04149778978283474,
+        "3. > 6.564e-10": -0.35635247848164425,
+        "Missing": 0.26463899363777676
+      }
+    },
+    "BEHAV_INST_LATE_SHARE_L3M": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        0.3333333333333333
+      ],
+      "woe": {
+        "1. <= 0": 0.14855945018663377,
+        "2. 0 to 0.3333": -0.5249344734339293,
+        "3. > 0.3333": -0.6122999694940309,
+        "Missing": -0.0032915944510300754
+      }
+    },
+    "BEHAV_INST_MAX_DPD_L3M": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        2.0
+      ],
+      "woe": {
+        "1. <= 0": 0.14855945018663377,
+        "2. 0 to 2": -0.33585695142485067,
+        "3. > 2": -0.7313654194689283,
+        "Missing": -0.0032915944510300754
+      }
+    },
+    "BEHAV_INST_LATE_SHARE_L6M": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        0.0625,
+        0.2
+      ],
+      "woe": {
+        "1. <= 0": 0.18616871982167385,
+        "2. 0 to 0.0625": -0.41788576090693774,
+        "3. 0.0625 to 0.2": -0.45466173869398957,
+        "4. > 0.2": -0.5406597019120954,
+        "Missing": -0.008581241318496323
+      }
+    },
+    "BEHAV_INST_MAX_DPD_L6M": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        1.0,
+        3.0
+      ],
+      "woe": {
+        "1. <= 0": 0.18616871982167385,
+        "2. 0 to 1": -0.2360667922532541,
+        "3. 1 to 3": -0.37531569241549617,
+        "4. > 3": -0.6763307413535036,
+        "Missing": -0.008581241318496323
+      }
+    },
+    "BEHAV_INST_LATE_SHARE_L12M": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        0.08695652173913043,
+        0.2222222222222222
+      ],
+      "woe": {
+        "1. <= 0": 0.20874212825829133,
+        "2. 0 to 0.08696": -0.24535834798390482,
+        "3. 0.08696 to 0.2222": -0.4257108301783453,
+        "4. > 0.2222": -0.5739881055341888,
+        "Missing": 0.026717265026995812
+      }
+    },
+    "BEHAV_INST_MAX_DPD_L12M": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        2.0,
+        5.0
+      ],
+      "woe": {
+        "1. <= 0": 0.20874212825829133,
+        "2. 0 to 2": -0.16675874330221152,
+        "3. 2 to 5": -0.34882319232435816,
+        "4. > 5": -0.7218628892530139,
+        "Missing": 0.026717265026995812
+      }
+    },
+    "BEHAV_INST_LATE_SHARE_L2Y": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        0.043478260869565216,
+        0.10286576168929219,
+        0.2222222222222222
+      ],
+      "woe": {
+        "1. <= 0": 0.22995606337554625,
+        "2. 0 to 0.04348": -0.010048694616564617,
+        "3. 0.04348 to 0.1029": -0.2347783475893442,
+        "4. 0.1029 to 0.2222": -0.3820984919860581,
+        "5. > 0.2222": -0.5789134700408218,
+        "Missing": 0.056579633221113604
+      }
+    },
+    "BEHAV_INST_MAX_DPD_L2Y": {
+      "type": "numeric",
+      "bins": [
+        0.0,
+        1.0,
+        4.0,
+        7.0
+      ],
+      "woe": {
+        "1. <= 0": 0.22995606337554625,
+        "2. 0 to 1": -0.01455209449179408,
+        "3. 1 to 4": -0.17364650315105978,
+        "4. 4 to 7": -0.3041940221301427,
+        "5. > 7": -0.7198905786113915,
+        "Missing": 0.056579633221113604
+      }
+    },
+    "BEHAV_INST_YEARS_SINCE_LATE": {
+      "type": "numeric",
+      "bins": [
+        0.12328767031431198,
+        0.3369863033294678,
+        0.6465753316879272,
+        0.9917808175086975,
+        1.4191781282424927,
+        2.06575345993042,
+        2.9906848907470662,
+        4.336986064910889,
+        5.767123222351074
+      ],
+      "woe": {
+        "1. <= 0.1233": -0.6204285438984692,
+        "2. 0.1233 to 0.337": -0.4157631717580091,
+        "3. 0.337 to 0.6466": -0.34376719393643745,
+        "4. 0.6466 to 0.9918": -0.31180134232754725,
+        "5. 0.9918 to 1.419": -0.16682284393402902,
+        "6. 1.419 to 2.066": -0.12772642066531226,
+        "7. 2.066 to 2.991": 0.010991999985566648,
+        "8. 2.991 to 4.337": 0.14232302693327623,
+        "9. 4.337 to 5.767": 0.19245428492341374,
+        "10. > 5.767": 0.32857340415606007,
+        "Missing": 0.19444228179101397
+      }
+    },
+    "BEHAV_INST_LATE_TREND": {
+      "type": "numeric",
+      "bins": [
+        -0.11764705882352941,
+        -0.05,
+        -0.017543859649122806,
+        0.0,
+        0.05952380952380952
+      ],
+      "woe": {
+        "1. <= -0.1176": -0.022713155771196574,
+        "2. -0.1176 to -0.05": 0.08251043714296735,
+        "3. -0.05 to -0.01754": 0.21027302494958844,
+        "4. -0.01754 to 0": 0.1246465798150831,
+        "5. 0 to 0.05952": -0.3732629098420534,
+        "6. > 0.05952": -0.4591763914228319,
+        "Missing": 0.026778492391054558
+      }
+    },
+    "BEHAV_NO_INSTALLMENTS": {
+      "type": "numeric",
+      "bins": [
+        0.0
+      ],
+      "woe": {
+        "1. <= 0": -0.012792060042174707,
+        "2. > 0": 0.2643532296754258
+      }
+    }
+  }
+}

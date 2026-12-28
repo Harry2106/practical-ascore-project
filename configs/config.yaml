@@ -1,0 +1,23 @@
+# Settings shared by notebooks and scripts. Change a number here, not inside the code.
+raw_dir: data/raw          # override in configs/local.yaml (not in git)
+seed: 42
+
+columns:
+  id: SK_ID_CURR
+  target: TARGET           # 1 = bad
+
+split:                     # shares of all customers
+  valid: 0.20
+  test: 0.20
+
+selection:                 # notebook 03, measured on train only
+  max_missing: 0.95        # drop a feature with more missing values than this
+  max_top_share: 0.99      # drop a feature when one value covers more customers than this
+  max_corr: 0.60          # near-duplicates: above this correlation, keep only the higher IV
+  min_iv: 0.02          # Logistic Regression only: drop features with a lower IV
+  max_psi: 0.25            # drop a feature whose mix changes more than this from train to valid
+
+# Add a section here when you reach that stage, for example:
+# selection: {max_missing: 0.95, min_iv: 0.02, max_corr: 0.90}
+# scorecard: {base: 600, base_odds: 50, pdo: 20}
+# economics: {lgd: 0.70, revenue_rate: 0.25, funding_cost: 0.08}
