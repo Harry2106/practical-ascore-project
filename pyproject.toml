@@ -14,6 +14,7 @@ dependencies = [
     "lightgbm>=4.7",
     "optbinning>=0.21,<1.0",   # 1.x needs numpy 2
     "matplotlib",
+    "ipython",
     "shap>=0.49",
     "pyarrow",
     "pyyaml",
